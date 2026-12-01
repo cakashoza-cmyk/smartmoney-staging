@@ -1,0 +1,45 @@
+name: lending-radar-v2
+# Zero-cost weekly refresh of public credit-rating actions for the staging preview.
+on:
+  schedule:
+    - cron: "15 4 * * 6"   # 09:45 IST Saturday, after the main Smart Money ratings job
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: lending-radar-v2
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      TZ: Asia/Kolkata
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests pytest
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - name: Restore previous actions
+        working-directory: preview/lending-radar-v2
+        run: |
+          if [ -f data/processed/actions.jsonl.gz ]; then gzip -dkf data/processed/actions.jsonl.gz; fi
+      - name: Fetch rating actions and build bundle
+        working-directory: preview/lending-radar-v2
+        run: python3 pipeline/run.py --pause 1.0 --care-pdfs 40 --indra-pages 400 --crisil-pages 8
+      - name: Tests
+        working-directory: preview/lending-radar-v2
+        run: python3 -m pytest -q tests
+      - name: Commit exports
+        run: |
+          git config user.name "smartmoney-bot"
+          git config user.email "smartmoney-bot@users.noreply.github.com"
+          git pull --rebase -q || true
+          gzip -kf -9 preview/lending-radar-v2/data/processed/actions.jsonl
+          git add preview/lending-radar-v2/web/data \
+                  preview/lending-radar-v2/data/processed/source_status.json \
+                  preview/lending-radar-v2/data/processed/actions.jsonl.gz \
+                  preview/lending-radar-v2/data/processed/bundle.json
+          git diff --cached --quiet || (git commit -q -m "lending-radar-v2 data refresh $(date '+%Y-%m-%d %H:%M IST')" && git push)

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>Lending Radar — public credit-rating actions</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <h1>Lending Radar</h1>
+  <p class="sub">Public credit-rating actions as a proxy for whether a sector or company looks OK, Caution or Avoid to lend to right now.</p>
+  <p class="trust" id="trust">Built from public credit-rating actions; not a credit decision; educational.</p>
+  <p class="note" id="cautionNote">Caution-only. Not back-tested.</p>
+
+  <div class="search">
+    <label class="tiny" for="q">Search an industry or a company</label>
+    <input id="q" type="search" placeholder="e.g. textiles, chemicals, a company name" autocomplete="off" aria-autocomplete="list" aria-controls="suggest">
+    <div id="suggest" class="suggest" role="listbox"></div>
+  </div>
+
+  <section id="result" hidden></section>
+
+  <h2>Recent rating actions in South Gujarat</h2>
+  <p class="tiny">Only where a rating rationale states a registered-office or plant address in Surat, Vadodara, Valsad/Vapi, Bharuch/Ankleshwar, or adjoining Navsari/Tapi. Location is never guessed from the company name.</p>
+  <ul class="list" id="sgList"></ul>
+
+  <h2>Sectors by downgrade share</h2>
+  <p class="tiny">Agency-stated industries with enough 12-month history. Share is of upgrades + downgrades. Unknown industries are left out, not shown as zero.</p>
+  <ul class="list heat" id="heatList"></ul>
+
+  <details id="method">
+    <summary>How this works, sources and back-test</summary>
+    <div id="methodBody"></div>
+  </details>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

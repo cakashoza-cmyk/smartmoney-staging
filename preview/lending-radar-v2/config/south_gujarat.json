@@ -1,0 +1,34 @@
+{
+  "note": "A company is flagged only when a registered-office or plant/facility address in the rating rationale names one of these places. Company names are never used to guess location. Navsari and Tapi are included as adjoining South Gujarat districts (Know the Industry also covers them).",
+  "districts": {
+    "surat": {
+      "label": "Surat",
+      "places": ["Surat", "Hazira", "Sachin", "Palsana", "Bardoli", "Kadodara", "Kim", "Olpad", "Udhna", "Pandesara", "Varachha", "Katargam", "Magdalla", "Ichhapore", "Palsana", "Kosamba"]
+    },
+    "vadodara": {
+      "label": "Vadodara",
+      "places": ["Vadodara", "Baroda", "Makarpura", "Nandesari", "Ranoli", "Padra", "Waghodia", "Waghodiya", "Savli", "Karjan", "Maneja"]
+    },
+    "valsad": {
+      "label": "Valsad",
+      "places": ["Valsad", "Vapi", "Umargam", "Umbergaon", "Umbergaon", "Sarigam", "Atul", "Pardi", "Bhilad", "Bhilad"]
+    },
+    "bharuch": {
+      "label": "Bharuch",
+      "places": ["Bharuch", "Ankleshwar", "Ankleswar", "Dahej", "Panoli", "Jhagadia", "Jhagadiya", "Palej", "Vilayat"]
+    },
+    "navsari": {
+      "label": "Navsari",
+      "places": ["Navsari", "Chikhli", "Bilimora", "Billimora", "Gandevi"]
+    },
+    "tapi": {
+      "label": "Tapi",
+      "places": ["Vyara", "Songadh", "Tapi"]
+    }
+  },
+  "ambiguous_places": {
+    "Kim": "Only if Surat, Hazira, Kosamba, Olpad or Gujarat is in the same sentence.",
+    "Kosamba": "Only if Surat, Bharuch, Ankleshwar, Hazira or Gujarat is nearby.",
+    "Tapi": "Only as a district/place name, not the river in passing, and only with Gujarat or Vyara/Songadh nearby."
+  }
+}

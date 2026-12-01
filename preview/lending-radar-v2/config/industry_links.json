@@ -1,0 +1,15 @@
+{
+  "know_industry_base": "https://cakashoza-cmyk.github.io/smartmoney-staging/preview/know-industry/index.html",
+  "note": "Links are offered only for live Know the Industry pages, and only when the agency's own industry label clearly matches a Surat textile sub-segment or the broader Surat textile chain. They describe the Surat cluster, not all-India.",
+  "live_slugs": {
+    "surat-yarn-poy-fdy": {"title": "Polyester yarn (POY / FDY)", "match": ["poy", "fdy", "polyester yarn", "filament yarn"]},
+    "surat-texturising": {"title": "Texturising and twisting (DTY)", "match": ["texturis", "dty", "draw textur"]},
+    "surat-mmf-weaving": {"title": "MMF weaving (water-jet, rapier, air-jet)", "match": ["weaving", "woven", "fabric manufactur", "grey fabric", "water-jet", "water jet"]},
+    "surat-processing-dyeing": {"title": "Processing: dyeing and printing (job-work)", "match": ["dyeing", "printing", "processing", "process house", "fabric processing"]},
+    "surat-embroidery": {"title": "Embroidery", "match": ["embroider"]},
+    "surat-zari": {"title": "Zari", "match": ["zari", "zardosi", "metallic yarn"]},
+    "surat-garmenting": {"title": "Garmenting", "match": ["garment", "apparel", "rmg", "readymade"]},
+    "surat-textile-trading": {"title": "Textile traders and brokers", "match": ["textile trad", "fabric trad"]}
+  },
+  "chain_index_when": ["textile", "spinning", "ginning", "yarn", "fabric", "saree", "man-made fibre", "mmf", "polyester", "filament"]
+}

@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "label": "caution-only",
+  "back_tested": false,
+  "disclaimer": "Thresholds are a starting rule-set, not a credit decision. They are labelled caution-only and not back-tested until a back-test is published on this page. Built from public credit-rating actions; educational.",
+  "as_of_note": "Compared with the all-India baseline from the same dataset and window, so a sector is flagged when it is weaker than the market, not only when absolute shares look high (Issuer Not Cooperating is common in SME ratings).",
+  "industry": {
+    "min_actions_12m": 15,
+    "min_up_down_12m": 8,
+    "min_notch_obs_12m": 8,
+    "avoid": {
+      "downgrade_share_vs_india_pp": 15,
+      "min_up_down_for_share": 8,
+      "d_migrations_min": 3,
+      "d_rate_vs_india_multiple": 2.0,
+      "net_notch_drift_max": -0.4
+    },
+    "caution": {
+      "downgrade_share_vs_india_pp": 5,
+      "min_up_down_for_share": 6,
+      "inc_share_vs_india_pp": 10,
+      "min_actions_for_inc": 15,
+      "d_migrations_min": 1,
+      "net_notch_drift_max": -0.15
+    },
+    "ok": {
+      "downgrade_share_vs_india_pp_max": 0,
+      "upgrade_downgrade_ratio_min": 1.2
+    }
+  },
+  "company": {
+    "recent_months": 6,
+    "avoid": {
+      "latest_is_d": true,
+      "downgrade_to_c_or_below": true,
+      "inc_and_downgrade": true
+    },
+    "caution": {
+      "inc_outstanding": true,
+      "watch_negative": true,
+      "outlook_negative": true,
+      "recent_downgrade": true,
+      "latest_bb_or_below": true
+    },
+    "ok": {
+      "latest_bbb_minus_or_above": true,
+      "no_inc": true,
+      "no_negative_watch": true,
+      "no_recent_downgrade": true
+    }
+  }
+}
