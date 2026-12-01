@@ -1,0 +1,94 @@
+[
+  {
+    "id": "smartmoney_db",
+    "name": "Existing Smart Money official extracts (read-only)",
+    "publisher": "NSE / NSDL / AMFI via the project's public database asset",
+    "url": "https://github.com/cakashoza-cmyk/smartmoney/releases/tag/db",
+    "status": "working",
+    "as_of": null,
+    "notes": [
+      "Used only to seed series already ingested by the main pipeline. No tables are modified."
+    ]
+  },
+  {
+    "id": "nsdl_fpi_daily",
+    "name": "NSDL daily trends in FPI investments",
+    "publisher": "NSDL (for SEBI)",
+    "url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
+    "status": "working",
+    "as_of": "2026-12-01",
+    "coverage": "2025-12-01 to 2026-12-01",
+    "rows": 242,
+    "notes": [
+      "Skipped live fetch (--skip-fetch)."
+    ]
+  },
+  {
+    "id": "nse_fiidii",
+    "name": "NSE provisional FII/DII cash-market flows",
+    "publisher": "NSE",
+    "url": "https://www.nseindia.com/reports/fii-dii",
+    "status": "working",
+    "as_of": "2026-12-01",
+    "rows": 7
+  },
+  {
+    "id": "nsdl_fpi_sector",
+    "name": "NSDL fortnightly sector-wise FPI investment",
+    "publisher": "NSDL (for SEBI)",
+    "url": "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
+    "status": "working",
+    "as_of": "2026-11-15",
+    "coverage": "2017-01-15 to 2026-11-15"
+  },
+  {
+    "id": "nse_shp",
+    "name": "NSE quarterly shareholding patterns (XBRL), Nifty 500",
+    "publisher": "NSE / listed companies",
+    "url": "https://www.nseindia.com/companies-listing/corporate-filings-shareholding-pattern",
+    "status": "working",
+    "as_of": "2026-11-19",
+    "rows": 491
+  },
+  {
+    "id": "amc_portfolios",
+    "name": "AMC monthly scheme portfolios (parsed subset)",
+    "publisher": "Each AMC, under SEBI portfolio disclosure",
+    "url": "https://www.amfiindia.com/online-center/portfolio-disclosure",
+    "status": "partial",
+    "as_of": "2026-10-31",
+    "notes": [
+      "Sector allocation is the sum of listed-equity market values in active schemes of 5 fund house(s) whose monthly portfolio files could be read (aditya_birla, dsp, nippon, ppfas, sbi). It is not an all-India AMFI sector aggregate. Index funds, ETFs and arbitrage funds are left out. A share shift can come from prices as well as trades. Blocked fund-house sites (not fetched): amc_hdfc, amc_icici, amc_kotak, amc_tata, amc_edelweiss."
+    ]
+  },
+  {
+    "id": "bse_fiidii",
+    "name": "BSE FII/DII historical series",
+    "publisher": "BSE",
+    "url": "https://www.bseindia.com/markets/equity/EQReports/FiiDii.aspx",
+    "status": "blocked",
+    "notes": [
+      "BSE's public site now returns a JavaScript shell; the older FII/DII API returned HTML, not data. Not bypassed."
+    ]
+  },
+  {
+    "id": "nse_fiidii_history",
+    "name": "NSE historical FII/DII API",
+    "publisher": "NSE",
+    "url": "https://www.nseindia.com/reports/fii-dii",
+    "status": "blocked",
+    "notes": [
+      "Public historical endpoints (/api/historicalOR/fiidiiTrade and /api/historical/fiidii-trading) returned 404 or 503. The latest-day API works and is used instead."
+    ]
+  },
+  {
+    "id": "amfi_sector_aggregate",
+    "name": "AMFI all-India mutual-fund sector allocation",
+    "publisher": "AMFI",
+    "url": "https://www.amfiindia.com/research-information/amfi-monthly",
+    "status": "unavailable",
+    "notes": [
+      "AMFI's free monthly report is by scheme category (large-cap, small-cap, debt, etc.), not by equity sector. No free official all-India sector aggregate was found. Partial AMC-portfolio coverage is shown separately when available."
+    ]
+  }
+]

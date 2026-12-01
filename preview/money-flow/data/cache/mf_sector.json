@@ -1,0 +1,243 @@
+{
+  "status": "partial",
+  "amcs": [
+    {
+      "group": "aditya_birla",
+      "rows": 8208,
+      "from": "2026-07-31",
+      "to": "2026-10-31"
+    },
+    {
+      "group": "dsp",
+      "rows": 3963,
+      "from": "2026-07-31",
+      "to": "2026-10-31"
+    },
+    {
+      "group": "nippon",
+      "rows": 6407,
+      "from": "2026-07-31",
+      "to": "2026-10-31"
+    },
+    {
+      "group": "ppfas",
+      "rows": 948,
+      "from": "2026-07-31",
+      "to": "2026-10-31"
+    },
+    {
+      "group": "sbi",
+      "rows": 7786,
+      "from": "2026-07-31",
+      "to": "2026-10-31"
+    }
+  ],
+  "amc_count": 5,
+  "blocked_amcs": [
+    "amc_hdfc",
+    "amc_icici",
+    "amc_kotak",
+    "amc_tata",
+    "amc_edelweiss"
+  ],
+  "prev": "2026-09-30",
+  "cur": "2026-10-31",
+  "total_prev_cr": 1114216.92,
+  "total_cur_cr": 1108256.25,
+  "shifts": [
+    {
+      "industry_id": "information_technology",
+      "industry": "Information Technology",
+      "value_prev_cr": 61958.77,
+      "value_cur_cr": 72910.84,
+      "share_prev_pct": 5.561,
+      "share_cur_pct": 6.579,
+      "share_chg_pp": 1.018,
+      "value_chg_cr": 10952.07
+    },
+    {
+      "industry_id": "telecommunication",
+      "industry": "Telecommunication",
+      "value_prev_cr": 29036.71,
+      "value_cur_cr": 32897.37,
+      "share_prev_pct": 2.606,
+      "share_cur_pct": 2.968,
+      "share_chg_pp": 0.362,
+      "value_chg_cr": 3860.66
+    },
+    {
+      "industry_id": "healthcare",
+      "industry": "Healthcare",
+      "value_prev_cr": 100128.25,
+      "value_cur_cr": 101712.22,
+      "share_prev_pct": 8.986,
+      "share_cur_pct": 9.178,
+      "share_chg_pp": 0.191,
+      "value_chg_cr": 1583.97
+    },
+    {
+      "industry_id": "realty",
+      "industry": "Realty",
+      "value_prev_cr": 13570.45,
+      "value_cur_cr": 14608.01,
+      "share_prev_pct": 1.218,
+      "share_cur_pct": 1.318,
+      "share_chg_pp": 0.1,
+      "value_chg_cr": 1037.56
+    },
+    {
+      "industry_id": "media_entertainment_publication",
+      "industry": "Media, Entertainment & Publication",
+      "value_prev_cr": 1462.79,
+      "value_cur_cr": 1939.35,
+      "share_prev_pct": 0.131,
+      "share_cur_pct": 0.175,
+      "share_chg_pp": 0.044,
+      "value_chg_cr": 476.56
+    },
+    {
+      "industry_id": "construction",
+      "industry": "Construction",
+      "value_prev_cr": 22039.17,
+      "value_cur_cr": 22214.84,
+      "share_prev_pct": 1.978,
+      "share_cur_pct": 2.004,
+      "share_chg_pp": 0.026,
+      "value_chg_cr": 175.67
+    },
+    {
+      "industry_id": "textiles",
+      "industry": "Textiles",
+      "value_prev_cr": 8508.94,
+      "value_cur_cr": 8359.69,
+      "share_prev_pct": 0.764,
+      "share_cur_pct": 0.754,
+      "share_chg_pp": -0.009,
+      "value_chg_cr": -149.25
+    },
+    {
+      "industry_id": "power",
+      "industry": "Power",
+      "value_prev_cr": 54915.6,
+      "value_cur_cr": 54098.84,
+      "share_prev_pct": 4.929,
+      "share_cur_pct": 4.881,
+      "share_chg_pp": -0.047,
+      "value_chg_cr": -816.77
+    },
+    {
+      "industry_id": "automobile_and_auto_components",
+      "industry": "Automobile and Auto Components",
+      "value_prev_cr": 92203.59,
+      "value_cur_cr": 91174.62,
+      "share_prev_pct": 8.275,
+      "share_cur_pct": 8.227,
+      "share_chg_pp": -0.048,
+      "value_chg_cr": -1028.98
+    },
+    {
+      "industry_id": "fast_moving_consumer_goods",
+      "industry": "Fast Moving Consumer Goods",
+      "value_prev_cr": 58338.14,
+      "value_cur_cr": 57490.12,
+      "share_prev_pct": 5.236,
+      "share_cur_pct": 5.187,
+      "share_chg_pp": -0.048,
+      "value_chg_cr": -848.03
+    },
+    {
+      "industry_id": "services",
+      "industry": "Services",
+      "value_prev_cr": 16683.31,
+      "value_cur_cr": 15987.21,
+      "share_prev_pct": 1.497,
+      "share_cur_pct": 1.443,
+      "share_chg_pp": -0.055,
+      "value_chg_cr": -696.1
+    },
+    {
+      "industry_id": "oil_gas_consumable_fuels",
+      "industry": "Oil, Gas & Consumable Fuels",
+      "value_prev_cr": 55188.18,
+      "value_cur_cr": 54011.21,
+      "share_prev_pct": 4.953,
+      "share_cur_pct": 4.874,
+      "share_chg_pp": -0.08,
+      "value_chg_cr": -1176.97
+    },
+    {
+      "industry_id": "chemicals",
+      "industry": "Chemicals",
+      "value_prev_cr": 27502.75,
+      "value_cur_cr": 26460.3,
+      "share_prev_pct": 2.468,
+      "share_cur_pct": 2.388,
+      "share_chg_pp": -0.081,
+      "value_chg_cr": -1042.44
+    },
+    {
+      "industry_id": "consumer_services",
+      "industry": "Consumer Services",
+      "value_prev_cr": 68304.61,
+      "value_cur_cr": 66914.41,
+      "share_prev_pct": 6.13,
+      "share_cur_pct": 6.038,
+      "share_chg_pp": -0.092,
+      "value_chg_cr": -1390.2
+    },
+    {
+      "industry_id": "construction_materials",
+      "industry": "Construction Materials",
+      "value_prev_cr": 17493.29,
+      "value_cur_cr": 16214.15,
+      "share_prev_pct": 1.57,
+      "share_cur_pct": 1.463,
+      "share_chg_pp": -0.107,
+      "value_chg_cr": -1279.14
+    },
+    {
+      "industry_id": "consumer_durables",
+      "industry": "Consumer Durables",
+      "value_prev_cr": 30188.06,
+      "value_cur_cr": 28769.92,
+      "share_prev_pct": 2.709,
+      "share_cur_pct": 2.596,
+      "share_chg_pp": -0.113,
+      "value_chg_cr": -1418.14
+    },
+    {
+      "industry_id": "financial_services",
+      "industry": "Financial Services",
+      "value_prev_cr": 354522.61,
+      "value_cur_cr": 351095.95,
+      "share_prev_pct": 31.818,
+      "share_cur_pct": 31.68,
+      "share_chg_pp": -0.138,
+      "value_chg_cr": -3426.66
+    },
+    {
+      "industry_id": "metals_mining",
+      "industry": "Metals & Mining",
+      "value_prev_cr": 30465.13,
+      "value_cur_cr": 26217.6,
+      "share_prev_pct": 2.734,
+      "share_cur_pct": 2.366,
+      "share_chg_pp": -0.369,
+      "value_chg_cr": -4247.53
+    },
+    {
+      "industry_id": "capital_goods",
+      "industry": "Capital Goods",
+      "value_prev_cr": 71706.57,
+      "value_cur_cr": 65179.63,
+      "share_prev_pct": 6.436,
+      "share_cur_pct": 5.881,
+      "share_chg_pp": -0.554,
+      "value_chg_cr": -6526.94
+    }
+  ],
+  "source_id": "amc_portfolios",
+  "source_url": "https://www.amfiindia.com/online-center/portfolio-disclosure",
+  "label": "ESTIMATED VALUE",
+  "note": "Sector allocation is the sum of listed-equity market values in active schemes of 5 fund house(s) whose monthly portfolio files could be read (aditya_birla, dsp, nippon, ppfas, sbi). It is not an all-India AMFI sector aggregate. Index funds, ETFs and arbitrage funds are left out. A share shift can come from prices as well as trades. Blocked fund-house sites (not fetched): amc_hdfc, amc_icici, amc_kotak, amc_tata, amc_edelweiss."
+}

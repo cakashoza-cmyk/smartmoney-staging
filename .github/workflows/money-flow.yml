@@ -1,0 +1,57 @@
+name: money-flow
+# Zero-cost refresh of official capital-market flow data for the staging Money Flow tab.
+on:
+  schedule:
+    - cron: "0 14 * * 1-5"   # 19:30 IST Mon-Fri: daily flows, deals, insider filings
+    - cron: "15 1 * * 0"     # 06:45 IST Sunday: also tries the latest AMFI month and NSDL sector seed
+  workflow_dispatch:
+    inputs:
+      skip_fetch:
+        description: "Set to 1 to rebuild from caches and the public database only"
+        default: "0"
+permissions:
+  contents: write
+concurrency:
+  group: money-flow
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      TZ: Asia/Kolkata
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests pandas lxml beautifulsoup4 openpyxl xlrd pytest
+      - name: Restore public Smart Money database (read-only seed)
+        run: |
+          mkdir -p /tmp/sm-db
+          if curl -fsSL -o /tmp/sm-db/smartmoney.db.gz https://github.com/cakashoza-cmyk/smartmoney/releases/download/db/smartmoney.db.gz; then
+            gunzip -f /tmp/sm-db/smartmoney.db.gz
+            echo "db=/tmp/sm-db/smartmoney.db" >> "$GITHUB_ENV"
+          else
+            echo "No public database asset; continuing from caches only"
+            echo "db=" >> "$GITHUB_ENV"
+          fi
+      - name: Fetch official sources and build bundle
+        working-directory: preview/money-flow
+        run: |
+          EXTRA=""
+          if [ -n "$db" ]; then EXTRA="--db $db"; fi
+          if [ "${{ github.event.inputs.skip_fetch }}" = "1" ]; then EXTRA="$EXTRA --skip-fetch"; fi
+          python3 pipeline/run.py $EXTRA --pause 1.2 --months 13 --pit-days 21 --pit-xml-budget 200
+      - name: Tests
+        working-directory: preview/money-flow
+        run: python3 -m pytest -q tests
+      - name: Commit exports
+        run: |
+          git config user.name "smartmoney-bot"
+          git config user.email "smartmoney-bot@users.noreply.github.com"
+          git pull --rebase -q || true
+          git add preview/money-flow/data/moneyflow.json \
+                  preview/money-flow/data/source_status.json \
+                  preview/money-flow/data/cache/*.json
+          git diff --cached --quiet || (git commit -q -m "money-flow data refresh $(date '+%Y-%m-%d %H:%M IST')" && git push)

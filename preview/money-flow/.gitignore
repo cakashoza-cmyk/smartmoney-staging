@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+*.db.gz
+data/cache/*.xml
+data/raw/
+data/cache/deals.json
+data/cache/fpi_sector.json
