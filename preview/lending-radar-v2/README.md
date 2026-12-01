@@ -23,7 +23,7 @@ pip install requests
 # pdftotext (poppler-utils) is used for a capped set of CARE PDFs
 python3 pipeline/run.py --pause 1.0
 python3 -m pytest -q tests
-# then serve web/
+# then serve this folder (index.html + data/)
 ```
 
 `python3 pipeline/run.py --skip-fetch` rebuilds the UI bundle from `data/processed/actions.jsonl`.

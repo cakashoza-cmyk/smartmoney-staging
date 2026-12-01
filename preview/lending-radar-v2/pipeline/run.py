@@ -23,7 +23,7 @@ from locations import extract_south_gujarat
 DATA = ROOT / "data"
 CACHE = DATA / "cache"
 PROC = DATA / "processed"
-WEBDATA = ROOT / "web" / "data"
+WEBDATA = ROOT / "data"
 
 
 def attach_crisil_locations(rows: list[dict], loc_by_prid: dict) -> None:

@@ -38,7 +38,7 @@ jobs:
           git config user.email "smartmoney-bot@users.noreply.github.com"
           git pull --rebase -q || true
           gzip -kf -9 preview/lending-radar-v2/data/processed/actions.jsonl
-          git add preview/lending-radar-v2/web/data \
+          git add preview/lending-radar-v2/data/bundle.json preview/lending-radar-v2/data/thresholds.json \
                   preview/lending-radar-v2/data/processed/source_status.json \
                   preview/lending-radar-v2/data/processed/actions.jsonl.gz \
                   preview/lending-radar-v2/data/processed/bundle.json
