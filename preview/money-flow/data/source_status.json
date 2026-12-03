@@ -16,12 +16,12 @@
     "publisher": "NSDL (for SEBI)",
     "url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
     "status": "working",
-    "as_of": "2026-12-01",
-    "coverage": "2025-12-01 to 2026-12-01",
-    "rows": 242,
-    "notes": [
-      "Skipped live fetch (--skip-fetch)."
-    ]
+    "notes": [],
+    "latest_attempt_ok": true,
+    "as_of": "2026-12-02",
+    "coverage": "2025-12-01 to 2026-12-02",
+    "rows": 243,
+    "months_fetched": 2
   },
   {
     "id": "nse_fiidii",
@@ -29,8 +29,77 @@
     "publisher": "NSE",
     "url": "https://www.nseindia.com/reports/fii-dii",
     "status": "working",
-    "as_of": "2026-12-01",
-    "rows": 7
+    "notes": [
+      "NSE publishes only the latest session via this public API; history is accumulated run by run."
+    ],
+    "as_of": "2026-12-02",
+    "rows": 8,
+    "coverage": "2026-11-20 to 2026-12-02"
+  },
+  {
+    "id": "nse_deals",
+    "name": "NSE bulk and block deals",
+    "publisher": "NSE",
+    "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+    "status": "working",
+    "notes": [],
+    "as_of": "2026-12-02",
+    "coverage": "2025-11-24 to 2026-12-02",
+    "rows": 33456
+  },
+  {
+    "id": "nse_sast_reg29",
+    "name": "NSE SAST Regulation 29 disclosures",
+    "publisher": "NSE",
+    "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
+    "status": "working",
+    "notes": [],
+    "as_of": "2026-12-02",
+    "coverage": "2026-10-21 to 2026-12-02",
+    "rows": 430
+  },
+  {
+    "id": "nse_pit",
+    "name": "NSE PIT (insider) Regulation 7(2) filings + XBRL",
+    "publisher": "NSE",
+    "url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
+    "status": "working",
+    "notes": [
+      "XML budget reached (200); remaining filings listed, amounts not yet parsed."
+    ],
+    "as_of": "2026-12-02",
+    "coverage": "2026-09-11 to 2026-12-02",
+    "filings": 527,
+    "parsed_trades": 724,
+    "xml_new": 200,
+    "xml_fail": 0
+  },
+  {
+    "id": "nse_pledges",
+    "name": "NSE promoter pledged-share disclosures (Reg. 31 book)",
+    "publisher": "NSE",
+    "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
+    "status": "working",
+    "notes": [
+      "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots."
+    ],
+    "as_of": "2026-12-02",
+    "rows": 1710,
+    "snapshots_kept": [
+      "2026-12-01",
+      "2026-12-02"
+    ]
+  },
+  {
+    "id": "amfi_monthly",
+    "name": "AMFI monthly mutual fund industry data",
+    "publisher": "AMFI",
+    "url": "https://www.amfiindia.com/research-information/amfi-monthly",
+    "status": "working",
+    "notes": [
+      "https://portal.amfiindia.com/spages/amnov2026repo.xls -> 404: HTTP 404"
+    ],
+    "as_of": "2026-10-31"
   },
   {
     "id": "nsdl_fpi_sector",
