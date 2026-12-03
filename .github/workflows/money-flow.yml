@@ -50,8 +50,13 @@ jobs:
         run: |
           git config user.name "smartmoney-bot"
           git config user.email "smartmoney-bot@users.noreply.github.com"
-          git pull --rebase -q || true
-          git add preview/money-flow/data/moneyflow.json \
+          git add -f preview/money-flow/data/moneyflow.json \
                   preview/money-flow/data/source_status.json \
                   preview/money-flow/data/cache/*.json
-          git diff --cached --quiet || (git commit -q -m "money-flow data refresh $(date '+%Y-%m-%d %H:%M IST')" && git push)
+          if git diff --cached --quiet; then
+            echo "No money-flow data changes to commit"
+            exit 0
+          fi
+          git commit -q -m "money-flow data refresh $(date '+%Y-%m-%d %H:%M IST')"
+          git pull --rebase
+          git push

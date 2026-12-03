@@ -5,5 +5,3 @@ __pycache__/
 *.db.gz
 data/cache/*.xml
 data/raw/
-data/cache/deals.json
-data/cache/fpi_sector.json
