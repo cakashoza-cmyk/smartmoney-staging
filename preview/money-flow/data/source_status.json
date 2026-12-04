@@ -18,9 +18,9 @@
     "status": "working",
     "notes": [],
     "latest_attempt_ok": true,
-    "as_of": "2026-12-03",
-    "coverage": "2025-12-01 to 2026-12-03",
-    "rows": 244,
+    "as_of": "2026-12-04",
+    "coverage": "2025-12-01 to 2026-12-04",
+    "rows": 245,
     "months_fetched": 2
   },
   {
@@ -28,61 +28,66 @@
     "name": "NSE provisional FII/DII cash-market flows",
     "publisher": "NSE",
     "url": "https://www.nseindia.com/reports/fii-dii",
-    "status": "blocked",
+    "status": "working",
     "notes": [
-      "NSE publishes only the latest session via this public API; history is accumulated run by run.",
-      "Fetch failed: https://www.nseindia.com/api/fiidiiTradeReact -> None: https://www.nseindia.com/api/fiidiiTradeReact -> 403: forbidden"
+      "NSE publishes only the latest session via this public API; history is accumulated run by run."
     ],
-    "as_of": "2026-12-02",
-    "coverage": "2026-11-20 to 2026-12-02",
-    "rows": 8
+    "as_of": "2026-12-04",
+    "rows": 9,
+    "coverage": "2026-11-20 to 2026-12-04"
   },
   {
     "id": "nse_deals",
     "name": "NSE bulk and block deals",
     "publisher": "NSE",
     "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
-    "status": "blocked",
-    "notes": [
-      "bulk 2026-11-19..https://www.nseindia.com/api/historicalOR/bulk-block-short-deals?optionType=bulk_deals&from=19-11-2026&to=25-11-2026&csv=true -> None: https://www.nseindia.com/api/historicalOR/bulk-block-short-deals?optionType=bulk_deals&from=19-11-2026&to=25-11-2026&csv=true -> 403: forbidden: https://www.nseindia.com/api/historicalOR/bulk-block-short-deals?optionType=bulk_deals&from=19-11-2026&to=25-11-2026&csv=true -> None: https://www.nseindia.com/api/historicalOR/bulk-block-short-deals?optionType=bulk_deals&from=19-11-2026&to=25-11-2026&csv=true -> 403: forbidden",
-      "cannot access local variable 'e' where it is not associated with a value"
-    ]
+    "status": "working",
+    "notes": [],
+    "as_of": "2026-12-04",
+    "coverage": "2025-11-24 to 2026-12-04",
+    "rows": 34419
   },
   {
     "id": "nse_sast_reg29",
     "name": "NSE SAST Regulation 29 disclosures",
     "publisher": "NSE",
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
-    "status": "blocked",
-    "notes": [
-      "https://www.nseindia.com/api/corporate-sast-reg29?index=equities&from_date=19-10-2026&to_date=03-12-2026 -> None: https://www.nseindia.com/api/corporate-sast-reg29?index=equities&from_date=19-10-2026&to_date=03-12-2026 -> 403: forbidden"
-    ],
-    "as_of": "2026-12-02",
-    "rows": 430
+    "status": "working",
+    "notes": [],
+    "as_of": "2026-12-03",
+    "coverage": "2026-10-21 to 2026-12-03",
+    "rows": 434
   },
   {
     "id": "nse_pit",
     "name": "NSE PIT (insider) Regulation 7(2) filings + XBRL",
     "publisher": "NSE",
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
-    "status": "blocked",
-    "notes": [
-      "https://www.nseindia.com/api/corporates-pit-gg?index=equities&from_date=12-11-2026&to_date=03-12-2026 -> None: https://www.nseindia.com/api/corporates-pit-gg?index=equities&from_date=12-11-2026&to_date=03-12-2026 -> 403: forbidden"
-    ],
-    "filings": 527,
-    "parsed_trades": 724
+    "status": "working",
+    "notes": [],
+    "as_of": "2026-12-04",
+    "coverage": "2026-09-11 to 2026-12-04",
+    "filings": 591,
+    "parsed_trades": 983,
+    "xml_new": 126,
+    "xml_fail": 0
   },
   {
     "id": "nse_pledges",
     "name": "NSE promoter pledged-share disclosures (Reg. 31 book)",
     "publisher": "NSE",
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-    "status": "blocked",
+    "status": "working",
     "notes": [
-      "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots.",
-      "https://www.nseindia.com/api/corporate-pledgedata?index=equities&from_date=03-11-2026&to_date=03-12-2026 -> None: https://www.nseindia.com/api/corporate-pledgedata?index=equities&from_date=03-11-2026&to_date=03-12-2026 -> 403: forbidden"
+      "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots."
     ],
-    "as_of": "2026-12-02"
+    "as_of": "2026-12-04",
+    "rows": 1710,
+    "snapshots_kept": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-04"
+    ]
   },
   {
     "id": "amfi_monthly",
