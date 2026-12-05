@@ -3,10 +3,10 @@
     "source": "CRISIL listing JSON",
     "ok": true,
     "error": null,
-    "rows": 21637,
+    "rows": 8000,
     "url": "https://www.crisilratings.com/bin/crisil/listing/rating_sme_listing_service.json?cmd=RR&resourcePath=/content/crisilratings/en/home/our-business/ratings/rating-rationale/jcr:content/wrapper_100_par/ratingresultlisting",
-    "numFound": 39887,
-    "fetched_pages": 7
+    "numFound": 39901,
+    "fetched_pages": 9
   },
   {
     "source": "CRISIL monthly rating-actions newsletter",
@@ -85,9 +85,9 @@
     "source": "India Ratings GetListing_RAC JSON",
     "ok": true,
     "error": null,
-    "rows": 6454,
+    "rows": 6518,
     "url": "https://www.indiaratings.co.in/pressReleases/GetListing_RAC?type=rac&year={y}&pageNo={p}&searchText=",
-    "pages": 325
+    "pages": 328
   },
   {
     "source": "ICRA AllRatingRationales HTML",
@@ -99,28 +99,23 @@
   },
   {
     "source": "CARE rrcompany feed + press-release PDFs",
-    "ok": true,
-    "error": null,
-    "rows": 1000,
-    "url": "https://www.careratings.com/rrcompany?companyName=IDBI&YearID=2022&fdate=&tdate=",
-    "feed_items": 1000,
-    "pdfs_parsed": 40,
-    "pdf_errors": 1,
-    "note": "Feed listed 1000 press releases (about the latest month). Action, industry and address were parsed from 40 PDFs only, to respect rate limits. The rest are stored as company/date/URL with action 'unknown' and are excluded from ratios."
+    "ok": false,
+    "error": "https://www.careratings.com/rrcompany?companyName=IDBI&YearID=2022&fdate=&tdate= -> 404: not found",
+    "rows": 0,
+    "url": "https://www.careratings.com/rrcompany?companyName=IDBI&YearID=2022&fdate=&tdate="
   },
   {
     "source": "Acuité connect.acuite.in/liveratings",
-    "ok": true,
-    "error": null,
-    "rows": 200,
-    "url": "https://connect.acuite.in/liveratings?page=1",
-    "note": "List page gives company and date only. Action, rating, industry and address are not stated there, so these rows are excluded from upgrade/downgrade ratios (action = unknown)."
+    "ok": false,
+    "error": "https://connect.acuite.in/liveratings?page=1 -> 403: blocked or login required (not bypassed)",
+    "rows": 0,
+    "url": "https://connect.acuite.in/liveratings?page=1"
   },
   {
     "source": "Brickwork Ratings homepage press-release list",
     "ok": true,
     "error": null,
-    "rows": 29,
+    "rows": 24,
     "url": "https://www.brickworkratings.com/",
     "note": "Homepage lists recent press releases with a current rating. The action type (upgrade/downgrade) is usually not stated on the card, so these rows are excluded from ratios. Brickwork remains SEBI-registered."
   },
@@ -131,7 +126,7 @@
     "rows": 0,
     "url": "https://www.infomerics.com/pressrelease/searchresult",
     "note": "Homepage and press-release search page load, but the rating list is a client-rendered Next.js app without a public JSON listing we could collect without a browser session. Marked partial/unavailable. Not bypassed.",
-    "home_bytes": 231889,
+    "home_bytes": 232216,
     "press_bytes": 17399,
     "structured_list": false
   },
