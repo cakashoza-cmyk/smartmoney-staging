@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-06 14:20 IST",
+    "generated_at": "2026-12-08 08:55 IST",
     "timezone": "Asia/Calcutta",
     "disclaimer": "For educational and research purposes only; not investment advice; users must make their own decisions under their own registrations. Not a recommendation to buy, sell or hold any security. The author is not a SEBI-registered investment adviser or research analyst. Figures describe where disclosed money went; they are not a view on returns.",
     "universe": {
@@ -46,10 +46,10 @@
     }
   },
   "headline": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-07",
     "lines": [
-      "FPIs bought a net ₹15,516 cr of Indian equity in the week to 2026-12-04 (NSDL daily confirmed flows, 5 reporting days).",
-      "Foreign investors (NSE provisional, cash market) bought a net ₹7,742 cr; domestic institutions bought a net ₹586 cr, in the week to 2026-12-04 (4 sessions).",
+      "FPIs bought a net ₹12,638 cr of Indian equity in the week to 2026-12-07 (NSDL daily confirmed flows, 5 reporting days).",
+      "Foreign investors (NSE provisional, cash market) bought a net ₹2,120 cr; domestic institutions bought a net ₹6,236 cr, in the week to 2026-12-07 (4 sessions).",
       "Mutual funds had a net inflow of ₹32,994 cr in open-ended equity schemes in October 2026 (AMFI) — small-cap schemes ₹6,407 cr; mid-cap schemes ₹4,893 cr; large-cap schemes ₹1,032 cr.",
       "In the NSDL fortnight to 2026-11-30, FPIs' largest equity inflow was Financial Services (₹40,216 cr) and the largest outflow was Metals & Mining (−₹4,446 cr)."
     ],
@@ -75,9 +75,9 @@
       "status": "working",
       "notes": [],
       "latest_attempt_ok": true,
-      "as_of": "2026-12-04",
-      "coverage": "2025-12-01 to 2026-12-04",
-      "rows": 245,
+      "as_of": "2026-12-07",
+      "coverage": "2025-12-01 to 2026-12-07",
+      "rows": 246,
       "months_fetched": 2
     },
     {
@@ -89,9 +89,9 @@
       "notes": [
         "NSE publishes only the latest session via this public API; history is accumulated run by run."
       ],
-      "as_of": "2026-12-04",
-      "rows": 9,
-      "coverage": "2026-11-20 to 2026-12-04"
+      "as_of": "2026-12-07",
+      "rows": 10,
+      "coverage": "2026-11-20 to 2026-12-07"
     },
     {
       "id": "nse_deals",
@@ -100,9 +100,9 @@
       "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
       "status": "working",
       "notes": [],
-      "as_of": "2026-12-04",
-      "coverage": "2025-11-24 to 2026-12-04",
-      "rows": 34419
+      "as_of": "2026-12-07",
+      "coverage": "2025-11-24 to 2026-12-07",
+      "rows": 34737
     },
     {
       "id": "nse_sast_reg29",
@@ -111,9 +111,9 @@
       "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
       "status": "working",
       "notes": [],
-      "as_of": "2026-12-06",
-      "coverage": "2026-10-21 to 2026-12-06",
-      "rows": 450
+      "as_of": "2026-12-07",
+      "coverage": "2026-10-21 to 2026-12-07",
+      "rows": 502
     },
     {
       "id": "nse_pit",
@@ -121,13 +121,15 @@
       "publisher": "NSE",
       "url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
       "status": "working",
-      "notes": [],
-      "as_of": "2026-12-04",
-      "coverage": "2026-09-11 to 2026-12-04",
-      "filings": 600,
-      "parsed_trades": 997,
-      "xml_new": 9,
-      "xml_fail": 0
+      "notes": [
+        "XML TAINWALCHM 5032: https://nsearchives.nseindia.in/corporate/xbrl/IT_481_WebXMLFile_20261208_083608528.xml -> 404: HTTP 404"
+      ],
+      "as_of": "2026-12-07",
+      "coverage": "2026-09-01 to 2026-12-07",
+      "filings": 635,
+      "parsed_trades": 1067,
+      "xml_new": 34,
+      "xml_fail": 1
     },
     {
       "id": "nse_pledges",
@@ -138,13 +140,14 @@
       "notes": [
         "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots."
       ],
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-08",
       "rows": 0,
       "snapshots_kept": [
         "2026-12-01",
         "2026-12-02",
         "2026-12-04",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-08"
       ]
     },
     {
@@ -1451,48 +1454,53 @@
           "date": "2026-12-04",
           "equity_net": 447.49,
           "debt_net": -341.15
+        },
+        {
+          "date": "2026-12-07",
+          "equity_net": -94.2,
+          "debt_net": 577.07
         }
       ],
       "windows": {
         "1w": {
-          "value": 15516.46,
+          "value": 12638.42,
           "status": "ok",
           "observations": 5,
-          "first": "2026-11-30",
-          "last": "2026-12-04",
-          "start": "2026-11-28",
-          "end": "2026-12-04"
+          "first": "2026-12-01",
+          "last": "2026-12-07",
+          "start": "2026-12-01",
+          "end": "2026-12-07"
         },
         "1m": {
-          "value": 154358.96,
+          "value": 130156.37,
           "status": "ok",
-          "observations": 20,
-          "first": "2026-11-05",
-          "last": "2026-12-04",
-          "start": "2026-11-05",
-          "end": "2026-12-04"
+          "observations": 19,
+          "first": "2026-11-09",
+          "last": "2026-12-07",
+          "start": "2026-11-08",
+          "end": "2026-12-07"
         },
         "3m": {
-          "value": 105961.27,
+          "value": 112316.81,
           "status": "ok",
           "observations": 60,
-          "first": "2026-09-07",
-          "last": "2026-12-04",
-          "start": "2026-09-05",
-          "end": "2026-12-04"
+          "first": "2026-09-08",
+          "last": "2026-12-07",
+          "start": "2026-09-08",
+          "end": "2026-12-07"
         },
         "12m": {
-          "value": -135413.64,
+          "value": -136808.91,
           "status": "ok",
           "observations": 241,
-          "first": "2025-12-05",
-          "last": "2026-12-04",
-          "start": "2025-12-05",
-          "end": "2026-12-04"
+          "first": "2025-12-08",
+          "last": "2026-12-07",
+          "start": "2025-12-08",
+          "end": "2026-12-07"
         }
       },
-      "as_of": "2026-12-04",
-      "coverage": "2025-12-01 to 2026-12-04"
+      "as_of": "2026-12-07",
+      "coverage": "2025-12-01 to 2026-12-07"
     },
     "fiidii_nse": {
       "title": "FII and DII provisional cash-market flows (NSE)",
@@ -1545,92 +1553,99 @@
           "date": "2026-12-04",
           "fii_net": -456.31,
           "dii_net": 743.19
+        },
+        {
+          "date": "2026-12-07",
+          "fii_net": 683.64,
+          "dii_net": 3344.6
         }
       ],
       "windows": {
-        "available_days": 9,
-        "last": "2026-12-04",
+        "available_days": 10,
+        "last": "2026-12-07",
         "fii": {
           "1w": {
-            "value": 7741.52,
+            "value": 2119.79,
             "status": "ok",
             "observations": 4,
-            "first": "2026-11-30",
-            "last": "2026-12-04",
-            "start": "2026-11-28",
-            "end": "2026-12-04"
+            "first": "2026-12-01",
+            "last": "2026-12-07",
+            "start": "2026-12-01",
+            "end": "2026-12-07"
           },
           "1m": {
-            "value": null,
-            "status": "insufficient_data",
-            "observations": 9,
-            "min_required": 10,
-            "start": "2026-11-05",
-            "end": "2026-12-04"
+            "value": 36363.31,
+            "status": "ok",
+            "observations": 10,
+            "first": "2026-11-20",
+            "last": "2026-12-07",
+            "start": "2026-11-08",
+            "end": "2026-12-07"
           },
           "3m": {
             "value": null,
             "status": "insufficient_data",
-            "observations": 9,
+            "observations": 10,
             "min_required": 30,
-            "start": "2026-09-05",
-            "end": "2026-12-04"
+            "start": "2026-09-08",
+            "end": "2026-12-07"
           },
           "12m": {
             "value": null,
             "status": "insufficient_data",
-            "observations": 9,
+            "observations": 10,
             "min_required": 150,
-            "start": "2025-12-05",
-            "end": "2026-12-04"
+            "start": "2025-12-08",
+            "end": "2026-12-07"
           }
         },
         "dii": {
           "1w": {
-            "value": 586.31,
+            "value": 6236.46,
             "status": "ok",
             "observations": 4,
-            "first": "2026-11-30",
-            "last": "2026-12-04",
-            "start": "2026-11-28",
-            "end": "2026-12-04"
+            "first": "2026-12-01",
+            "last": "2026-12-07",
+            "start": "2026-12-01",
+            "end": "2026-12-07"
           },
           "1m": {
-            "value": null,
-            "status": "insufficient_data",
-            "observations": 9,
-            "min_required": 10,
-            "start": "2026-11-05",
-            "end": "2026-12-04"
+            "value": 5404.01,
+            "status": "ok",
+            "observations": 10,
+            "first": "2026-11-20",
+            "last": "2026-12-07",
+            "start": "2026-11-08",
+            "end": "2026-12-07"
           },
           "3m": {
             "value": null,
             "status": "insufficient_data",
-            "observations": 9,
+            "observations": 10,
             "min_required": 30,
-            "start": "2026-09-05",
-            "end": "2026-12-04"
+            "start": "2026-09-08",
+            "end": "2026-12-07"
           },
           "12m": {
             "value": null,
             "status": "insufficient_data",
-            "observations": 9,
+            "observations": 10,
             "min_required": 150,
-            "start": "2025-12-05",
-            "end": "2026-12-04"
+            "start": "2025-12-08",
+            "end": "2026-12-07"
           }
         },
         "1w": {
           "status": "ok",
-          "fii_net": 7741.52,
-          "dii_net": 586.31,
+          "fii_net": 2119.79,
+          "dii_net": 6236.46,
           "observations": 4,
-          "last": "2026-12-04",
-          "end": "2026-12-04"
+          "last": "2026-12-07",
+          "end": "2026-12-07"
         }
       },
-      "as_of": "2026-12-04",
-      "coverage": "2026-11-20 to 2026-12-04"
+      "as_of": "2026-12-07",
+      "coverage": "2026-11-20 to 2026-12-07"
     },
     "amfi": {
       "title": "Mutual fund net inflows by scheme category (AMFI monthly)",
@@ -2209,97 +2224,19 @@
         }
       ],
       "windows_by_category": {
-        "amfi_equity_schemes__mid_cap_fund": {
-          "name": "mid cap fund",
-          "section": "equity schemes",
+        "amfi_debt_schemes__liquid_fund": {
+          "name": "liquid fund",
+          "section": "debt schemes",
           "windows": {
             "1m": {
-              "value": 4892.62,
+              "value": 70533.75,
               "status": "ok",
               "observations": 1,
               "from": "2026-10-31",
               "to": "2026-10-31"
             },
             "3m": {
-              "value": 19716.86,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-08-31",
-              "to": "2026-10-31"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 3,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_exchange_traded_funds_etfs__gold_etf": {
-          "name": "gold etf",
-          "section": "exchange traded funds etfs",
-          "windows": {
-            "1m": {
-              "value": 3474.03,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-10-31",
-              "to": "2026-10-31"
-            },
-            "3m": {
-              "value": 10521.34,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-08-31",
-              "to": "2026-10-31"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 3,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_equity_schemes__thematic_fund": {
-          "name": "thematic fund",
-          "section": "equity schemes",
-          "windows": {
-            "1m": {
-              "value": 1162.48,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-10-31",
-              "to": "2026-10-31"
-            },
-            "3m": {
-              "value": 4728.73,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-08-31",
-              "to": "2026-10-31"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 3,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_equity_schemes__contra_fund": {
-          "name": "contra fund",
-          "section": "equity schemes",
-          "windows": {
-            "1m": {
-              "value": 1694.13,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-10-31",
-              "to": "2026-10-31"
-            },
-            "3m": {
-              "value": 2924.26,
+              "value": -5275.17,
               "status": "ok",
               "observations": 3,
               "from": "2026-08-31",
@@ -2340,32 +2277,6 @@
             }
           }
         },
-        "amfi_equity_schemes__large_cap_fund": {
-          "name": "large cap fund",
-          "section": "equity schemes",
-          "windows": {
-            "1m": {
-              "value": 1032.39,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-10-31",
-              "to": "2026-10-31"
-            },
-            "3m": {
-              "value": 744.5,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-08-31",
-              "to": "2026-10-31"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 3,
-              "min_required": 12
-            }
-          }
-        },
         "amfi_equity_schemes__large_mid_cap_fund": {
           "name": "large mid cap fund",
           "section": "equity schemes",
@@ -2392,6 +2303,58 @@
             }
           }
         },
+        "amfi_equity_schemes__elss_tax_saver_fund": {
+          "name": "elss tax saver fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": -577.88,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-10-31",
+              "to": "2026-10-31"
+            },
+            "3m": {
+              "value": -2318.33,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-08-31",
+              "to": "2026-10-31"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 3,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_equity_schemes__value_fund": {
+          "name": "value fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": 556.22,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-10-31",
+              "to": "2026-10-31"
+            },
+            "3m": {
+              "value": 1871.52,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-08-31",
+              "to": "2026-10-31"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 3,
+              "min_required": 12
+            }
+          }
+        },
         "amfi_equity_schemes__focused_fund": {
           "name": "focused fund",
           "section": "equity schemes",
@@ -2405,6 +2368,58 @@
             },
             "3m": {
               "value": 3310.93,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-08-31",
+              "to": "2026-10-31"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 3,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_equity_schemes__flexi_cap_fund": {
+          "name": "flexi cap fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": 4979.95,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-10-31",
+              "to": "2026-10-31"
+            },
+            "3m": {
+              "value": 16741.18,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-08-31",
+              "to": "2026-10-31"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 3,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_exchange_traded_funds_etfs__equity_etf": {
+          "name": "equity etf",
+          "section": "exchange traded funds etfs",
+          "windows": {
+            "1m": {
+              "value": 12973.78,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-10-31",
+              "to": "2026-10-31"
+            },
+            "3m": {
+              "value": 30171.23,
               "status": "ok",
               "observations": 3,
               "from": "2026-08-31",
@@ -2445,110 +2460,6 @@
             }
           }
         },
-        "amfi_equity_schemes__multi_cap_fund": {
-          "name": "multi cap fund",
-          "section": "equity schemes",
-          "windows": {
-            "1m": {
-              "value": 2977.86,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-10-31",
-              "to": "2026-10-31"
-            },
-            "3m": {
-              "value": 10570.19,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-08-31",
-              "to": "2026-10-31"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 3,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_equity_schemes__sectoral_fund": {
-          "name": "sectoral fund",
-          "section": "equity schemes",
-          "windows": {
-            "1m": {
-              "value": 551.59,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-10-31",
-              "to": "2026-10-31"
-            },
-            "3m": {
-              "value": 2338.42,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-08-31",
-              "to": "2026-10-31"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 3,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_equity_schemes__value_fund": {
-          "name": "value fund",
-          "section": "equity schemes",
-          "windows": {
-            "1m": {
-              "value": 556.22,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-10-31",
-              "to": "2026-10-31"
-            },
-            "3m": {
-              "value": 1871.52,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-08-31",
-              "to": "2026-10-31"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 3,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_exchange_traded_funds_etfs__equity_etf": {
-          "name": "equity etf",
-          "section": "exchange traded funds etfs",
-          "windows": {
-            "1m": {
-              "value": 12973.78,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-10-31",
-              "to": "2026-10-31"
-            },
-            "3m": {
-              "value": 30171.23,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-08-31",
-              "to": "2026-10-31"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 3,
-              "min_required": 12
-            }
-          }
-        },
         "amfi_equity_schemes__small_cap_fund": {
           "name": "small cap fund",
           "section": "equity schemes",
@@ -2575,19 +2486,71 @@
             }
           }
         },
-        "amfi_equity_schemes__elss_tax_saver_fund": {
-          "name": "elss tax saver fund",
-          "section": "equity schemes",
+        "amfi_exchange_traded_funds_etfs__gold_etf": {
+          "name": "gold etf",
+          "section": "exchange traded funds etfs",
           "windows": {
             "1m": {
-              "value": -577.88,
+              "value": 3474.03,
               "status": "ok",
               "observations": 1,
               "from": "2026-10-31",
               "to": "2026-10-31"
             },
             "3m": {
-              "value": -2318.33,
+              "value": 10521.34,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-08-31",
+              "to": "2026-10-31"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 3,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_equity_schemes__mid_cap_fund": {
+          "name": "mid cap fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": 4892.62,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-10-31",
+              "to": "2026-10-31"
+            },
+            "3m": {
+              "value": 19716.86,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-08-31",
+              "to": "2026-10-31"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 3,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_equity_schemes__multi_cap_fund": {
+          "name": "multi cap fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": 2977.86,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-10-31",
+              "to": "2026-10-31"
+            },
+            "3m": {
+              "value": 10570.19,
               "status": "ok",
               "observations": 3,
               "from": "2026-08-31",
@@ -2627,19 +2590,19 @@
             }
           }
         },
-        "amfi_debt_schemes__liquid_fund": {
-          "name": "liquid fund",
-          "section": "debt schemes",
+        "amfi_equity_schemes__thematic_fund": {
+          "name": "thematic fund",
+          "section": "equity schemes",
           "windows": {
             "1m": {
-              "value": 70533.75,
+              "value": 1162.48,
               "status": "ok",
               "observations": 1,
               "from": "2026-10-31",
               "to": "2026-10-31"
             },
             "3m": {
-              "value": -5275.17,
+              "value": 4728.73,
               "status": "ok",
               "observations": 3,
               "from": "2026-08-31",
@@ -2653,19 +2616,71 @@
             }
           }
         },
-        "amfi_equity_schemes__flexi_cap_fund": {
-          "name": "flexi cap fund",
+        "amfi_equity_schemes__sectoral_fund": {
+          "name": "sectoral fund",
           "section": "equity schemes",
           "windows": {
             "1m": {
-              "value": 4979.95,
+              "value": 551.59,
               "status": "ok",
               "observations": 1,
               "from": "2026-10-31",
               "to": "2026-10-31"
             },
             "3m": {
-              "value": 16741.18,
+              "value": 2338.42,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-08-31",
+              "to": "2026-10-31"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 3,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_equity_schemes__large_cap_fund": {
+          "name": "large cap fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": 1032.39,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-10-31",
+              "to": "2026-10-31"
+            },
+            "3m": {
+              "value": 744.5,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-08-31",
+              "to": "2026-10-31"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 3,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_equity_schemes__contra_fund": {
+          "name": "contra fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": 1694.13,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-10-31",
+              "to": "2026-10-31"
+            },
+            "3m": {
+              "value": 2924.26,
               "status": "ok",
               "observations": 3,
               "from": "2026-08-31",
@@ -4961,9 +4976,9 @@
       "note": "Only trades reported as bulk (about 0.5% of shares) or in the block window. Many names are brokers or proprietary desks. Window: last 30 days from the as-of date.",
       "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
       "label": "VERIFIED FACT",
-      "from": "2026-11-04",
-      "to": "2026-12-04",
-      "count": 4753,
+      "from": "2026-11-07",
+      "to": "2026-12-07",
+      "count": 4727,
       "top_buys": [
         {
           "date": "2026-11-19",
@@ -5078,20 +5093,6 @@
           "label": "VERIFIED FACT"
         },
         {
-          "date": "2026-11-06",
-          "symbol": "GROWW",
-          "name": "Billionbrains Garage Ventures Ltd.",
-          "client": "GOLDMAN SACHS BANK EUROPE SE - ODI",
-          "group": "Bank ODI / arbitrage desks (P-notes, derivatives hedging)",
-          "side": "BUY",
-          "quantity": 35518249.0,
-          "price": 215.01,
-          "amount_inr_cr": 763.68,
-          "kind": "bulk",
-          "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
-          "label": "VERIFIED FACT"
-        },
-        {
           "date": "2026-12-02",
           "symbol": "PAYTM",
           "name": "One 97 Communications Ltd.",
@@ -5129,6 +5130,20 @@
           "quantity": 3476928.0,
           "price": 1469.25,
           "amount_inr_cr": 510.8476464,
+          "kind": "bulk",
+          "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+          "label": "VERIFIED FACT"
+        },
+        {
+          "date": "2026-11-25",
+          "symbol": "APLAPOLLO",
+          "name": "Apl Apollo Tubes Ltd",
+          "client": "GRAVITON RESEARCH CAPITAL LLP",
+          "group": null,
+          "side": "BUY",
+          "quantity": 3476928.0,
+          "price": 1469.25,
+          "amount_inr_cr": 510.8476,
           "kind": "bulk",
           "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
           "label": "VERIFIED FACT"
@@ -5304,7 +5319,7 @@
           "label": "VERIFIED FACT"
         }
       ],
-      "coverage_all": "2025-11-24 to 2026-12-04"
+      "coverage_all": "2025-11-24 to 2026-12-07"
     }
   },
   "insider": {
@@ -5313,8 +5328,8 @@
       "note": "SEBI PIT Regulation 7(2) filings on NSE. Quantities and values come from each filing's official XBRL, not from an AI summary. A cluster means several different people reported buying the same company in a short window; it is not a recommendation.",
       "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
       "label": "REPORTED ANNOUNCEMENT",
-      "filings_listed": 600,
-      "trades_parsed": 997,
+      "filings_listed": 635,
+      "trades_parsed": 1067,
       "top_buys": [
         {
           "symbol": "BAJFINANCE",
@@ -5936,6 +5951,23 @@
           "note": "4 different people reported buying in a 14-day window."
         },
         {
+          "symbol": "COMSYN",
+          "company": "COMMERCIAL SYN BAGS LTD",
+          "people": [
+            "Anil Choudhary",
+            "Ashay Choudhary",
+            "Mohan Lal Choudhary",
+            "Pramal Choudhary",
+            "Ravindra Choudhary",
+            "Vidhya Choudhary"
+          ],
+          "filings": 6,
+          "from": "2026-12-01",
+          "to": "2026-12-01",
+          "value_inr_cr": 4.064,
+          "note": "6 different people reported buying in a 14-day window."
+        },
+        {
           "symbol": "INDOCO",
           "company": "INDOCO REMEDIES LIMITED",
           "people": [
@@ -5978,20 +6010,6 @@
           "to": "2026-11-18",
           "value_inr_cr": 10.6922,
           "note": "3 different people reported buying in a 14-day window."
-        },
-        {
-          "symbol": "CONTROLPR",
-          "company": "CONTROL PRINT LIMITED",
-          "people": [
-            "BASANT KUMAR KABRA",
-            "SHIVA BASANT KABRA",
-            "SILVER PLASTOCHEM PRIVATE LIMITED"
-          ],
-          "filings": 4,
-          "from": "2026-11-12",
-          "to": "2026-11-13",
-          "value_inr_cr": 14.5008,
-          "note": "3 different people reported buying in a 14-day window."
         }
       ]
     },
@@ -6000,7 +6018,7 @@
       "note": "Exchange disclosures under SAST Regulation 29. Percentages and share counts are as filed.",
       "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
       "label": "REPORTED ANNOUNCEMENT",
-      "count": 450,
+      "count": 502,
       "recent_acquisitions": [
         {
           "symbol": "SAMHI",
@@ -6580,17 +6598,18 @@
           "symbol": "GANDHAR",
           "company": "Gandhar Oil Refinery (India) Limited",
           "people": [
+            "Gandhar Coal & Mines Private Limited",
             "Gandhar Coals & Mines Private Limited",
             "Gandhar Coals and Mines Private Limited",
             "Ramesh Babulal Parekh",
             "Samir Ramesh Parekh",
             "Saurabh Ramesh Parekh"
           ],
-          "filings": 10,
+          "filings": 11,
           "from": "2026-11-15",
-          "to": "2026-11-27",
+          "to": "2026-12-06",
           "value_inr_cr": null,
-          "note": "5 different people reported buying in a 21-day window."
+          "note": "6 different people reported buying in a 21-day window."
         },
         {
           "symbol": "INDOCO",
@@ -6600,17 +6619,18 @@
             "Aditi Milind Panandikar (For myself and on behalf of Madhura Suresh Kare)",
             "Aruna Suresh Kare",
             "Madhura Suresh Kare",
+            "Mr. Suresh G Kare",
             "Mr.Suresh G Kare",
             "Mrs. Aruna Suresh Kare",
             "Ms. Aditi M. Panandikar",
             "Ms. Madhura Suresh Kare",
             "Suresh G Kare"
           ],
-          "filings": 9,
+          "filings": 10,
           "from": "2026-11-19",
-          "to": "2026-12-02",
+          "to": "2026-12-07",
           "value_inr_cr": null,
-          "note": "9 different people reported buying in a 21-day window."
+          "note": "10 different people reported buying in a 21-day window."
         },
         {
           "symbol": "CENTURYPLY",
@@ -6638,9 +6658,9 @@
             "Sanjay Goenka.",
             "Vansh Goenka"
           ],
-          "filings": 7,
+          "filings": 8,
           "from": "2026-11-26",
-          "to": "2026-11-27",
+          "to": "2026-12-07",
           "value_inr_cr": null,
           "note": "7 different people reported buying in a 21-day window."
         },
@@ -6674,6 +6694,21 @@
           "to": "2026-12-06",
           "value_inr_cr": null,
           "note": "5 different people reported buying in a 21-day window."
+        },
+        {
+          "symbol": "DHRUV",
+          "company": "Dhruv Consultancy Services Limited",
+          "people": [
+            "Mr. Sandeep B. Dandawate",
+            "Pandurang B Dandawate",
+            "Pandurang B Dandawate HUF",
+            "Sandeep B Dandawate"
+          ],
+          "filings": 6,
+          "from": "2026-11-30",
+          "to": "2026-12-07",
+          "value_inr_cr": null,
+          "note": "4 different people reported buying in a 21-day window."
         },
         {
           "symbol": "EMBDL",
@@ -6720,6 +6755,34 @@
           "note": "4 different people reported buying in a 21-day window."
         },
         {
+          "symbol": "USHAMART",
+          "company": "Usha Martin Limited",
+          "people": [
+            "Rajeev Jhawar",
+            "UMIL SHARE & STOCK BROKING SERVICES LTD",
+            "Umil Share & Stock Broking Services Ltd"
+          ],
+          "filings": 4,
+          "from": "2026-12-02",
+          "to": "2026-12-07",
+          "value_inr_cr": null,
+          "note": "3 different people reported buying in a 21-day window."
+        },
+        {
+          "symbol": "CHEMBOND",
+          "company": "Chembond Material Technologies Limited",
+          "people": [
+            "Amrita Sameer Shah",
+            "Nirmal V. Shah",
+            "Raunaq Sameer Shah"
+          ],
+          "filings": 3,
+          "from": "2026-11-26",
+          "to": "2026-12-07",
+          "value_inr_cr": null,
+          "note": "3 different people reported buying in a 21-day window."
+        },
+        {
           "symbol": "DBOL",
           "company": "Dhampur Bio Organics Limited",
           "people": [
@@ -6730,20 +6793,6 @@
           "filings": 3,
           "from": "2026-10-21",
           "to": "2026-10-21",
-          "value_inr_cr": null,
-          "note": "3 different people reported buying in a 21-day window."
-        },
-        {
-          "symbol": "DHRUV",
-          "company": "Dhruv Consultancy Services Limited",
-          "people": [
-            "Mr. Sandeep B. Dandawate",
-            "Pandurang B Dandawate",
-            "Pandurang B Dandawate HUF"
-          ],
-          "filings": 3,
-          "from": "2026-11-30",
-          "to": "2026-12-06",
           "value_inr_cr": null,
           "note": "3 different people reported buying in a 21-day window."
         },
@@ -6783,8 +6832,8 @@
       "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
       "label": "REPORTED ANNOUNCEMENT",
       "status": "ok",
-      "as_of": "2026-12-06",
-      "prev": "2026-12-04",
+      "as_of": "2026-12-08",
+      "prev": "2026-12-06",
       "rising": [],
       "falling": [],
       "largest": []
