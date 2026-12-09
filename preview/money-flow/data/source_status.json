@@ -18,9 +18,9 @@
     "status": "working",
     "notes": [],
     "latest_attempt_ok": true,
-    "as_of": "2026-12-07",
-    "coverage": "2025-12-01 to 2026-12-07",
-    "rows": 246,
+    "as_of": "2026-12-08",
+    "coverage": "2025-12-01 to 2026-12-08",
+    "rows": 247,
     "months_fetched": 2
   },
   {
@@ -32,9 +32,9 @@
     "notes": [
       "NSE publishes only the latest session via this public API; history is accumulated run by run."
     ],
-    "as_of": "2026-12-07",
-    "rows": 10,
-    "coverage": "2026-11-20 to 2026-12-07"
+    "as_of": "2026-12-08",
+    "rows": 11,
+    "coverage": "2026-11-20 to 2026-12-08"
   },
   {
     "id": "nse_deals",
@@ -43,9 +43,9 @@
     "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-07",
-    "coverage": "2025-11-24 to 2026-12-07",
-    "rows": 34737
+    "as_of": "2026-12-08",
+    "coverage": "2025-11-24 to 2026-12-08",
+    "rows": 35073
   },
   {
     "id": "nse_sast_reg29",
@@ -54,9 +54,9 @@
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-07",
-    "coverage": "2026-10-21 to 2026-12-07",
-    "rows": 502
+    "as_of": "2026-12-08",
+    "coverage": "2026-10-21 to 2026-12-08",
+    "rows": 536
   },
   {
     "id": "nse_pit",
@@ -64,15 +64,13 @@
     "publisher": "NSE",
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
     "status": "working",
-    "notes": [
-      "XML TAINWALCHM 5032: https://nsearchives.nseindia.in/corporate/xbrl/IT_481_WebXMLFile_20261208_083608528.xml -> 404: HTTP 404"
-    ],
-    "as_of": "2026-12-07",
-    "coverage": "2026-09-01 to 2026-12-07",
-    "filings": 635,
-    "parsed_trades": 1067,
-    "xml_new": 34,
-    "xml_fail": 1
+    "notes": [],
+    "as_of": "2026-12-08",
+    "coverage": "2026-09-01 to 2026-12-08",
+    "filings": 658,
+    "parsed_trades": 1110,
+    "xml_new": 24,
+    "xml_fail": 0
   },
   {
     "id": "nse_pledges",
@@ -84,7 +82,7 @@
       "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots."
     ],
     "as_of": "2026-12-08",
-    "rows": 0,
+    "rows": 1710,
     "snapshots_kept": [
       "2026-12-01",
       "2026-12-02",
