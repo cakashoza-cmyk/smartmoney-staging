@@ -18,9 +18,9 @@
     "status": "working",
     "notes": [],
     "latest_attempt_ok": true,
-    "as_of": "2026-12-09",
-    "coverage": "2025-12-01 to 2026-12-09",
-    "rows": 248,
+    "as_of": "2026-12-10",
+    "coverage": "2025-12-01 to 2026-12-10",
+    "rows": 249,
     "months_fetched": 2
   },
   {
@@ -32,9 +32,9 @@
     "notes": [
       "NSE publishes only the latest session via this public API; history is accumulated run by run."
     ],
-    "as_of": "2026-12-09",
-    "rows": 12,
-    "coverage": "2026-11-20 to 2026-12-09"
+    "as_of": "2026-12-10",
+    "rows": 13,
+    "coverage": "2026-11-20 to 2026-12-10"
   },
   {
     "id": "nse_deals",
@@ -43,9 +43,9 @@
     "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-09",
-    "coverage": "2025-11-24 to 2026-12-09",
-    "rows": 35607
+    "as_of": "2026-12-10",
+    "coverage": "2025-11-24 to 2026-12-10",
+    "rows": 36071
   },
   {
     "id": "nse_sast_reg29",
@@ -54,9 +54,9 @@
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-09",
-    "coverage": "2026-10-21 to 2026-12-09",
-    "rows": 553
+    "as_of": "2026-12-10",
+    "coverage": "2026-10-21 to 2026-12-10",
+    "rows": 564
   },
   {
     "id": "nse_pit",
@@ -65,11 +65,11 @@
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-09",
-    "coverage": "2026-09-01 to 2026-12-09",
-    "filings": 687,
-    "parsed_trades": 1184,
-    "xml_new": 29,
+    "as_of": "2026-12-10",
+    "coverage": "2026-09-01 to 2026-12-10",
+    "filings": 724,
+    "parsed_trades": 1271,
+    "xml_new": 37,
     "xml_fail": 0
   },
   {
@@ -81,7 +81,7 @@
     "notes": [
       "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots."
     ],
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "rows": 1710,
     "snapshots_kept": [
       "2026-12-01",
@@ -89,19 +89,18 @@
       "2026-12-04",
       "2026-12-06",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ]
   },
   {
     "id": "amfi_monthly",
     "name": "AMFI monthly mutual fund industry data",
     "publisher": "AMFI",
-    "url": "https://www.amfiindia.com/research-information/amfi-monthly",
+    "url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
     "status": "working",
-    "notes": [
-      "https://portal.amfiindia.com/spages/amnov2026repo.xls -> 404: HTTP 404"
-    ],
-    "as_of": "2026-10-31"
+    "as_of": "2026-11-30",
+    "rows": 63
   },
   {
     "id": "nsdl_fpi_sector",
@@ -127,7 +126,7 @@
     "publisher": "Each AMC, under SEBI portfolio disclosure",
     "url": "https://www.amfiindia.com/online-center/portfolio-disclosure",
     "status": "partial",
-    "as_of": "2026-10-31",
+    "as_of": "2026-11-30",
     "notes": [
       "Sector allocation is the sum of listed-equity market values in active schemes of 5 fund house(s) whose monthly portfolio files could be read (aditya_birla, dsp, nippon, ppfas, sbi). It is not an all-India AMFI sector aggregate. Index funds, ETFs and arbitrage funds are left out. A share shift can come from prices as well as trades. Blocked fund-house sites (not fetched): amc_hdfc, amc_icici, amc_kotak, amc_tata, amc_edelweiss."
     ]

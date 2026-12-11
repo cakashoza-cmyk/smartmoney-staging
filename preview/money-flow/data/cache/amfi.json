@@ -19828,5 +19828,635 @@
     "section": "solution oriented schemes",
     "aum_inr_cr": 31276.54411843,
     "net_inflow_inr_cr": 31.4044043200001
+  },
+  {
+    "entity_id": "amfi_debt_schemes__overnight_fund",
+    "section": "Debt Schemes",
+    "name": "Overnight Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -30598.7601264203,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_debt_schemes__liquid_fund",
+    "section": "Debt Schemes",
+    "name": "Liquid Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 23944.8519653897,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_debt_schemes__ultra_short_term_fund",
+    "section": "Debt Schemes",
+    "name": "Ultra Short Term Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -1613.69390311002,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_debt_schemes__ultra_short_to_short_term_fund",
+    "section": "Debt Schemes",
+    "name": "Ultra Short to Short Term Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -1806.66429874,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_debt_schemes__money_market_fund",
+    "section": "Debt Schemes",
+    "name": "Money Market Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -17233.75812945,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_debt_schemes__short_term_fund",
+    "section": "Debt Schemes",
+    "name": "Short Term Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -899.374328119997,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_debt_schemes__medium_term_fund",
+    "section": "Debt Schemes",
+    "name": "Medium Term Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -368.01712324,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_debt_schemes__medium_to_long_term_fund",
+    "section": "Debt Schemes",
+    "name": "Medium to Long Term Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -36.9626901500001,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_debt_schemes__long_term_fund",
+    "section": "Debt Schemes",
+    "name": "Long Term Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -438.836805109999,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_debt_schemes__dynamic_term_fund",
+    "section": "Debt Schemes",
+    "name": "Dynamic Term Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 17.8301681299997,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_debt_schemes__corporate_bond_fund",
+    "section": "Debt Schemes",
+    "name": "Corporate Bond Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -1900.89434399,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_debt_schemes__credit_risk_fund",
+    "section": "Debt Schemes",
+    "name": "Credit Risk Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -64.1349390500002,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_debt_schemes__banking_and_psu_debt_fund",
+    "section": "Debt Schemes",
+    "name": "Banking and PSU Debt Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -960.669438829999,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_debt_schemes__gilt_fund",
+    "section": "Debt Schemes",
+    "name": "Gilt Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -223.23330963,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_debt_schemes__10_year_constant_maturity_gilt_fund",
+    "section": "Debt Schemes",
+    "name": "10-year Constant Maturity Gilt Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 158.53175043,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_debt_schemes__floating_interest_rates_fund",
+    "section": "Debt Schemes",
+    "name": "Floating Interest Rates Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 1050.93344319,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_debt_schemes__sectoral_fund",
+    "section": "Debt Schemes",
+    "name": "Sectoral Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 2305.60729896,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_equity_schemes__multi_cap_fund",
+    "section": "Equity Schemes",
+    "name": "Multi Cap Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 1718.63611436,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_equity_schemes__large_cap_fund",
+    "section": "Equity Schemes",
+    "name": "Large Cap Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -3520.84094089,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_equity_schemes__large_mid_cap_fund",
+    "section": "Equity Schemes",
+    "name": "Large & Mid Cap Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 1263.9729512,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_equity_schemes__mid_cap_fund",
+    "section": "Equity Schemes",
+    "name": "Mid Cap Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 3800.97325081,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_equity_schemes__small_cap_fund",
+    "section": "Equity Schemes",
+    "name": "Small Cap Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 5258.28730483,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_equity_schemes__flexi_cap_fund",
+    "section": "Equity Schemes",
+    "name": "Flexi Cap Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 3122.01476273,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_equity_schemes__dividend_yield_fund",
+    "section": "Equity Schemes",
+    "name": "Dividend Yield Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -173.54766048,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_equity_schemes__value_fund",
+    "section": "Equity Schemes",
+    "name": "Value Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -502.489336400001,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_equity_schemes__contra_fund",
+    "section": "Equity Schemes",
+    "name": "Contra Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -457.9594446,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_equity_schemes__focused_fund",
+    "section": "Equity Schemes",
+    "name": "Focused Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 363.089348960002,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_equity_schemes__sectoral_fund",
+    "section": "Equity Schemes",
+    "name": "Sectoral Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -414.597203410001,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_equity_schemes__thematic_fund",
+    "section": "Equity Schemes",
+    "name": "Thematic Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -2244.90454715001,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_equity_schemes__elss_tax_saver_fund",
+    "section": "Equity Schemes",
+    "name": "ELSS- Tax Saver Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -1283.37501343,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_hybrid_schemes__conservative_hybrid_fund",
+    "section": "Hybrid Schemes",
+    "name": "Conservative Hybrid Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -236.57637452,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_hybrid_schemes__balanced_hybrid_fund",
+    "section": "Hybrid Schemes",
+    "name": "Balanced Hybrid Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -2.10663047000003,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_hybrid_schemes__aggressive_hybrid_fund",
+    "section": "Hybrid Schemes",
+    "name": "Aggressive Hybrid Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -348.06562324,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_hybrid_schemes__balanced_advantage_fund_dynamic_asset_allocation",
+    "section": "Hybrid Schemes",
+    "name": "Balanced Advantage Fund/ Dynamic Asset Allocation",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -1837.44477314,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_hybrid_schemes__multi_asset_allocation_fund",
+    "section": "Hybrid Schemes",
+    "name": "Multi Asset Allocation Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 179.092162609993,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_hybrid_schemes__arbitrage_fund",
+    "section": "Hybrid Schemes",
+    "name": "Arbitrage Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 5845.28583631999,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_hybrid_schemes__equity_savings_fund",
+    "section": "Hybrid Schemes",
+    "name": "Equity Savings Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -816.758825499999,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_life_cycle_funds__life_cycle_fund_with_maturity_of_5_years",
+    "section": "Life Cycle Funds",
+    "name": "Life Cycle Fund with Maturity of 5 Years",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 0.690547919999995,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_life_cycle_funds__life_cycle_fund_with_maturity_of_10_years",
+    "section": "Life Cycle Funds",
+    "name": "Life Cycle Fund with Maturity of 10 Years",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 2.36243431,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_life_cycle_funds__life_cycle_fund_with_maturity_of_15_years",
+    "section": "Life Cycle Funds",
+    "name": "Life Cycle Fund with Maturity of 15 Years",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 2.52354973999999,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_life_cycle_funds__life_cycle_fund_with_maturity_of_20_years",
+    "section": "Life Cycle Funds",
+    "name": "Life Cycle Fund with Maturity of 20 Years",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 0.0,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_life_cycle_funds__life_cycle_fund_with_maturity_of_25_years",
+    "section": "Life Cycle Funds",
+    "name": "Life Cycle Fund with Maturity of 25 Years",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 0.0,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_life_cycle_funds__life_cycle_fund_with_maturity_of_30_years",
+    "section": "Life Cycle Funds",
+    "name": "Life Cycle Fund with Maturity of 30 Years",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 4.56179695,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_solution_oriented_schemes__retirement_fund",
+    "section": "Solution Oriented Schemes **",
+    "name": "Retirement Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -65.6459588,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_solution_oriented_schemes__childrens_fund",
+    "section": "Solution Oriented Schemes **",
+    "name": "Childrens' Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 240.56069912,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_index_funds__equity_funds",
+    "section": "Index Funds",
+    "name": "Equity Funds",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -91.8536661700018,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_index_funds__debt_funds",
+    "section": "Index Funds",
+    "name": "Debt Funds",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -1735.69036032,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_index_funds__hybrid_fund",
+    "section": "Index Funds",
+    "name": "Hybrid Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 26.43741439,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_exchange_traded_funds_etfs__equity_etf",
+    "section": "Exchange Traded Funds (ETFs)",
+    "name": "Equity ETF",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -824.5295377,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_exchange_traded_funds_etfs__debt_etf",
+    "section": "Exchange Traded Funds (ETFs)",
+    "name": "Debt ETF",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -1043.28350924001,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_exchange_traded_funds_etfs__hybrid_etf",
+    "section": "Exchange Traded Funds (ETFs)",
+    "name": "Hybrid ETF",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -0.98623,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_exchange_traded_funds_etfs__gold_etf",
+    "section": "Exchange Traded Funds (ETFs)",
+    "name": "Gold ETF",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 9076.7702449,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_exchange_traded_funds_etfs__silver_etf",
+    "section": "Exchange Traded Funds (ETFs)",
+    "name": "Silver ETF",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 9278.28168291,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_exchange_traded_funds_etfs__other_etf",
+    "section": "Exchange Traded Funds (ETFs)",
+    "name": "Other ETF",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 0.0,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_exchange_traded_funds_etfs__etfs_investing_overseas",
+    "section": "Exchange Traded Funds (ETFs)",
+    "name": "ETFs investing overseas",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 0.0,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_overseas_fund_of_funds__fund_of_funds_investing_overseas",
+    "section": "Overseas Fund of Funds",
+    "name": "Fund of Funds investing overseas",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -764.543594889999,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_income_debt_oriented_schemes__fixed_term_plan",
+    "section": "Income/Debt Oriented Schemes",
+    "name": "Fixed Term Plan",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 797.3329228,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_income_debt_oriented_schemes__infrastructure_debt_fund",
+    "section": "Income/Debt Oriented Schemes",
+    "name": "Infrastructure Debt Fund",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 0.0,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_income_debt_oriented_schemes__other_debt_scheme",
+    "section": "Income/Debt Oriented Schemes",
+    "name": "Other Debt Scheme",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -41.1376422,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_growth_equity_oriented_schemes__elss",
+    "section": "Growth/Equity Oriented Schemes",
+    "name": "ELSS",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -86.00729204,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_growth_equity_oriented_schemes__income_debt_oriented_schemes",
+    "section": "Growth/Equity Oriented Schemes",
+    "name": "Income/Debt Oriented Schemes",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": 0.0,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_grand_total",
+    "section": "Growth/Equity Oriented Schemes",
+    "name": "Grand total",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -4178.715949470658,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
+  },
+  {
+    "entity_id": "amfi_growth_equity_oriented_schemes__fund_of_funds_scheme_domestic",
+    "section": "Growth/Equity Oriented Schemes",
+    "name": "Fund of Funds Scheme (Domestic) **",
+    "period_end": "2026-11-30",
+    "net_inflow_inr_cr": -640.544639929998,
+    "source_id": "amfi_monthly",
+    "source_url": "https://portal.amfiindia.com/spages/amnov2026repo.xls",
+    "label": "VERIFIED FACT"
   }
 ]
