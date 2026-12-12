@@ -5,7 +5,7 @@
     "error": null,
     "rows": 8000,
     "url": "https://www.crisilratings.com/bin/crisil/listing/rating_sme_listing_service.json?cmd=RR&resourcePath=/content/crisilratings/en/home/our-business/ratings/rating-rationale/jcr:content/wrapper_100_par/ratingresultlisting",
-    "numFound": 39901,
+    "numFound": 39932,
     "fetched_pages": 9
   },
   {
@@ -85,9 +85,9 @@
     "source": "India Ratings GetListing_RAC JSON",
     "ok": true,
     "error": null,
-    "rows": 6518,
+    "rows": 6618,
     "url": "https://www.indiaratings.co.in/pressReleases/GetListing_RAC?type=rac&year={y}&pageNo={p}&searchText=",
-    "pages": 328
+    "pages": 333
   },
   {
     "source": "ICRA AllRatingRationales HTML",
@@ -115,7 +115,7 @@
     "source": "Brickwork Ratings homepage press-release list",
     "ok": true,
     "error": null,
-    "rows": 24,
+    "rows": 22,
     "url": "https://www.brickworkratings.com/",
     "note": "Homepage lists recent press releases with a current rating. The action type (upgrade/downgrade) is usually not stated on the card, so these rows are excluded from ratios. Brickwork remains SEBI-registered."
   },
@@ -126,7 +126,7 @@
     "rows": 0,
     "url": "https://www.infomerics.com/pressrelease/searchresult",
     "note": "Homepage and press-release search page load, but the rating list is a client-rendered Next.js app without a public JSON listing we could collect without a browser session. Marked partial/unavailable. Not bypassed.",
-    "home_bytes": 232216,
+    "home_bytes": 231484,
     "press_bytes": 17399,
     "structured_list": false
   },
