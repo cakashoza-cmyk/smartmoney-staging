@@ -52,11 +52,10 @@
     "name": "NSE SAST Regulation 29 disclosures",
     "publisher": "NSE",
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
-    "status": "blocked",
-    "notes": [
-      "Expecting value: line 2 column 1 (char 1)"
-    ],
+    "status": "working",
+    "notes": [],
     "as_of": "2026-12-10",
+    "coverage": "2026-10-21 to 2026-12-10",
     "rows": 564
   },
   {
@@ -68,9 +67,9 @@
     "notes": [],
     "as_of": "2026-12-11",
     "coverage": "2026-09-01 to 2026-12-11",
-    "filings": 758,
-    "parsed_trades": 1347,
-    "xml_new": 34,
+    "filings": 765,
+    "parsed_trades": 1397,
+    "xml_new": 7,
     "xml_fail": 0
   },
   {
@@ -78,12 +77,22 @@
     "name": "NSE promoter pledged-share disclosures (Reg. 31 book)",
     "publisher": "NSE",
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-    "status": "blocked",
+    "status": "working",
     "notes": [
-      "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots.",
-      "Expecting value: line 2 column 1 (char 1)"
+      "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots."
     ],
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-13",
+    "rows": 0,
+    "snapshots_kept": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-04",
+      "2026-12-06",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-13"
+    ]
   },
   {
     "id": "amfi_monthly",
@@ -108,7 +117,7 @@
     "publisher": "NSE / listed companies",
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-shareholding-pattern",
     "status": "working",
-    "as_of": "2026-11-26",
+    "as_of": "2026-12-10",
     "rows": 491
   },
   {
