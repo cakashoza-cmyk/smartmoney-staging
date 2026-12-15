@@ -13534,5 +13534,29 @@
     "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
     "label": "REPORTED ANNOUNCEMENT",
     "date": "2026-12-09"
+  },
+  {
+    "id": "182713|SAIL|14-Dec-2026 20:11",
+    "symbol": "SAIL",
+    "company": "Steel Authority of India Limited",
+    "person": "President of India, acting through the Ministry of Steel",
+    "promoter": true,
+    "reg_type": "Reg29(2)",
+    "kind": "Sale",
+    "mode": "Others",
+    "instrument": "Equity shares",
+    "period": "10-DEC-2026 to 11-DEC-2026",
+    "filed_at": "14-Dec-2026 20:11",
+    "shares_acq": null,
+    "shares_sale": null,
+    "shares_after": 2397456220.0,
+    "pct_acq": null,
+    "pct_sale": null,
+    "pct_after": 58.04,
+    "attachment": "https://nsearchives.nseindia.in/corporate/Dis16_12142026201100_54879.zip",
+    "source_id": "nse_sast_reg29",
+    "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
+    "label": "REPORTED ANNOUNCEMENT",
+    "date": "2026-12-14"
   }
 ]
