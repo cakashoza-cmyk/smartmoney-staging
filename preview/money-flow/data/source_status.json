@@ -18,9 +18,9 @@
     "status": "working",
     "notes": [],
     "latest_attempt_ok": true,
-    "as_of": "2026-12-14",
-    "coverage": "2025-12-01 to 2026-12-14",
-    "rows": 251,
+    "as_of": "2026-12-15",
+    "coverage": "2025-12-01 to 2026-12-15",
+    "rows": 252,
     "months_fetched": 2
   },
   {
@@ -32,9 +32,9 @@
     "notes": [
       "NSE publishes only the latest session via this public API; history is accumulated run by run."
     ],
-    "as_of": "2026-12-14",
-    "rows": 15,
-    "coverage": "2026-11-20 to 2026-12-14"
+    "as_of": "2026-12-15",
+    "rows": 16,
+    "coverage": "2026-11-20 to 2026-12-15"
   },
   {
     "id": "nse_deals",
@@ -43,9 +43,9 @@
     "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-14",
-    "coverage": "2025-11-24 to 2026-12-14",
-    "rows": 36743
+    "as_of": "2026-12-15",
+    "coverage": "2025-11-24 to 2026-12-15",
+    "rows": 37099
   },
   {
     "id": "nse_sast_reg29",
@@ -54,9 +54,9 @@
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-14",
-    "coverage": "2026-10-21 to 2026-12-14",
-    "rows": 565
+    "as_of": "2026-12-16",
+    "coverage": "2026-10-21 to 2026-12-16",
+    "rows": 567
   },
   {
     "id": "nse_pit",
@@ -64,15 +64,13 @@
     "publisher": "NSE",
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
     "status": "working",
-    "notes": [
-      "XML SRD 5240: https://nsearchives.nseindia.in/corporate/xbrl/IT_23651_WebXMLFile_20261215_163017848.xml -> 404: HTTP 404"
-    ],
-    "as_of": "2026-12-14",
-    "coverage": "2026-09-01 to 2026-12-14",
-    "filings": 809,
-    "parsed_trades": 1482,
-    "xml_new": 43,
-    "xml_fail": 1
+    "notes": [],
+    "as_of": "2026-12-15",
+    "coverage": "2026-09-01 to 2026-12-15",
+    "filings": 828,
+    "parsed_trades": 1523,
+    "xml_new": 20,
+    "xml_fail": 0
   },
   {
     "id": "nse_pledges",
