@@ -7070,5 +7070,32 @@
     "source_id": "nsdl_fpi_daily",
     "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
     "label": "VERIFIED FACT"
+  },
+  {
+    "date": "2026-12-17",
+    "reporting_date": "2026-12-17",
+    "equity_exchange_net": 2659.39,
+    "equity_buy": 16431.3,
+    "equity_sell": 13402.52,
+    "equity_net": 3028.78,
+    "debt_general_buy": 15.47,
+    "debt_general_sell": 12.61,
+    "debt_general_net": 2.86,
+    "debt_vrr_buy": 93.0,
+    "debt_vrr_sell": 127.18,
+    "debt_vrr_net": -34.18,
+    "debt_far_buy": 159.56,
+    "debt_far_sell": 97.17,
+    "debt_far_net": 62.39,
+    "hybrid_buy": 43.74,
+    "hybrid_sell": 36.1,
+    "hybrid_net": 7.64,
+    "aifs_buy": 0.0,
+    "aifs_sell": 0.0,
+    "aifs_net": 0.0,
+    "debt_net": 31.07,
+    "source_id": "nsdl_fpi_daily",
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
+    "label": "VERIFIED FACT"
   }
 ]

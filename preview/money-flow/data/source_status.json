@@ -18,9 +18,9 @@
     "status": "working",
     "notes": [],
     "latest_attempt_ok": true,
-    "as_of": "2026-12-16",
-    "coverage": "2025-12-01 to 2026-12-16",
-    "rows": 253,
+    "as_of": "2026-12-17",
+    "coverage": "2025-12-01 to 2026-12-17",
+    "rows": 254,
     "months_fetched": 2
   },
   {
@@ -32,9 +32,9 @@
     "notes": [
       "NSE publishes only the latest session via this public API; history is accumulated run by run."
     ],
-    "as_of": "2026-12-16",
-    "rows": 17,
-    "coverage": "2026-11-20 to 2026-12-16"
+    "as_of": "2026-12-17",
+    "rows": 18,
+    "coverage": "2026-11-20 to 2026-12-17"
   },
   {
     "id": "nse_deals",
@@ -43,9 +43,9 @@
     "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-16",
-    "coverage": "2025-11-24 to 2026-12-16",
-    "rows": 37509
+    "as_of": "2026-12-17",
+    "coverage": "2025-11-24 to 2026-12-17",
+    "rows": 37873
   },
   {
     "id": "nse_sast_reg29",
@@ -54,9 +54,9 @@
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-16",
-    "coverage": "2026-10-21 to 2026-12-16",
-    "rows": 567
+    "as_of": "2026-12-17",
+    "coverage": "2026-10-21 to 2026-12-17",
+    "rows": 575
   },
   {
     "id": "nse_pit",
@@ -65,10 +65,10 @@
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-16",
-    "coverage": "2026-09-01 to 2026-12-16",
-    "filings": 864,
-    "parsed_trades": 1591,
+    "as_of": "2026-12-17",
+    "coverage": "2026-09-01 to 2026-12-17",
+    "filings": 900,
+    "parsed_trades": 1661,
     "xml_new": 36,
     "xml_fail": 0
   },
@@ -81,17 +81,17 @@
     "notes": [
       "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots."
     ],
-    "as_of": "2026-12-16",
-    "rows": 1709,
+    "as_of": "2026-12-17",
+    "rows": 1710,
     "snapshots_kept": [
-      "2026-12-04",
       "2026-12-06",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
       "2026-12-13",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ]
   },
   {
