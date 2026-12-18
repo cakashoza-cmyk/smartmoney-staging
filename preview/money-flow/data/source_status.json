@@ -16,12 +16,16 @@
     "publisher": "NSDL (for SEBI)",
     "url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
     "status": "working",
-    "notes": [],
-    "latest_attempt_ok": true,
+    "notes": [
+      "Latest page failed: https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx -> None: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "Archive 2026-11-30 failed: https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx -> None: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "Archive 2026-12-31 failed: https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx -> None: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    ],
+    "latest_attempt_ok": false,
     "as_of": "2026-12-17",
     "coverage": "2025-12-01 to 2026-12-17",
     "rows": 254,
-    "months_fetched": 2
+    "months_fetched": 0
   },
   {
     "id": "nse_fiidii",
@@ -32,9 +36,9 @@
     "notes": [
       "NSE publishes only the latest session via this public API; history is accumulated run by run."
     ],
-    "as_of": "2026-12-17",
-    "rows": 18,
-    "coverage": "2026-11-20 to 2026-12-17"
+    "as_of": "2026-12-18",
+    "rows": 19,
+    "coverage": "2026-11-20 to 2026-12-18"
   },
   {
     "id": "nse_deals",
@@ -43,9 +47,9 @@
     "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-17",
-    "coverage": "2025-11-24 to 2026-12-17",
-    "rows": 37873
+    "as_of": "2026-12-18",
+    "coverage": "2025-11-24 to 2026-12-18",
+    "rows": 38243
   },
   {
     "id": "nse_sast_reg29",
@@ -54,9 +58,9 @@
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-17",
-    "coverage": "2026-10-21 to 2026-12-17",
-    "rows": 575
+    "as_of": "2026-12-18",
+    "coverage": "2026-10-21 to 2026-12-18",
+    "rows": 594
   },
   {
     "id": "nse_pit",
@@ -65,11 +69,11 @@
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-17",
-    "coverage": "2026-09-01 to 2026-12-17",
-    "filings": 900,
-    "parsed_trades": 1661,
-    "xml_new": 36,
+    "as_of": "2026-12-18",
+    "coverage": "2026-09-01 to 2026-12-18",
+    "filings": 948,
+    "parsed_trades": 1746,
+    "xml_new": 48,
     "xml_fail": 0
   },
   {
@@ -81,17 +85,17 @@
     "notes": [
       "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots."
     ],
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "rows": 1710,
     "snapshots_kept": [
-      "2026-12-06",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
       "2026-12-13",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ]
   },
   {
