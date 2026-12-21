@@ -217,12 +217,24 @@
   },
   {
     "date": "2026-12-18",
+    "source_id": "nse_fiidii",
+    "source_url": "https://www.nseindia.com/reports/fii-dii",
+    "label": "VERIFIED FACT",
     "dii_buy": 22763.41,
-    "dii_sell": 22914.2,
     "dii_net": -150.79,
+    "dii_sell": 22914.2,
     "fii_buy": 34773.36,
-    "fii_sell": 30647.19,
     "fii_net": 4126.17,
+    "fii_sell": 30647.19
+  },
+  {
+    "date": "2026-12-21",
+    "dii_buy": 21493.93,
+    "dii_sell": 13839.29,
+    "dii_net": 7654.64,
+    "fii_buy": 13769.35,
+    "fii_sell": 23199.02,
+    "fii_net": -9429.67,
     "source_id": "nse_fiidii",
     "source_url": "https://www.nseindia.com/reports/fii-dii",
     "label": "VERIFIED FACT"

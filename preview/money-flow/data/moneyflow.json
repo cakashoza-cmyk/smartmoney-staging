@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-20 11:45 IST",
+    "generated_at": "2026-12-22 03:29 IST",
     "timezone": "Asia/Calcutta",
     "disclaimer": "For educational and research purposes only; not investment advice; users must make their own decisions under their own registrations. Not a recommendation to buy, sell or hold any security. The author is not a SEBI-registered investment adviser or research analyst. Figures describe where disclosed money went; they are not a view on returns.",
     "universe": {
@@ -50,12 +50,12 @@
     }
   },
   "headline": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "lines": [
-      "FPIs bought a net ₹13,941 cr of Indian equity in the week to 2026-12-18 (NSDL daily confirmed flows, 5 reporting days).",
-      "Foreign investors (NSE provisional, cash market) bought a net ₹10,393 cr; domestic institutions sold a net −₹890 cr, in the week to 2026-12-18 (5 sessions).",
+      "FPIs bought a net ₹21,874 cr of Indian equity in the week to 2026-12-21 (NSDL daily confirmed flows, 5 reporting days).",
+      "Foreign investors (NSE provisional, cash market) sold a net −₹778 cr; domestic institutions bought a net ₹5,952 cr, in the week to 2026-12-21 (5 sessions).",
       "Mutual funds had a net inflow of ₹6,929 cr in open-ended equity schemes in November 2026 (AMFI) — small-cap schemes ₹5,258 cr; mid-cap schemes ₹3,801 cr; large-cap schemes −₹3,521 cr.",
-      "In the NSDL fortnight to 2026-11-30, FPIs' largest equity inflow was Financial Services (₹40,216 cr) and the largest outflow was Metals & Mining (−₹4,446 cr)."
+      "In the NSDL fortnight to 2026-12-15, FPIs' largest equity inflow was Financial Services (₹24,332 cr) and the largest outflow was Power (−₹18,414 cr)."
     ],
     "method": "Each line is a fixed template filled with sums already computed from official series. A window is shown only when it has enough observations; otherwise it is called insufficient data, never zero. No language model writes these figures. This is a description of where disclosed money went, not a view on what to buy or sell."
   },
@@ -79,9 +79,9 @@
       "status": "working",
       "notes": [],
       "latest_attempt_ok": true,
-      "as_of": "2026-12-18",
-      "coverage": "2025-12-01 to 2026-12-18",
-      "rows": 255,
+      "as_of": "2026-12-21",
+      "coverage": "2025-12-01 to 2026-12-21",
+      "rows": 256,
       "months_fetched": 2
     },
     {
@@ -93,9 +93,9 @@
       "notes": [
         "NSE publishes only the latest session via this public API; history is accumulated run by run."
       ],
-      "as_of": "2026-12-18",
-      "rows": 19,
-      "coverage": "2026-11-20 to 2026-12-18"
+      "as_of": "2026-12-21",
+      "rows": 20,
+      "coverage": "2026-11-20 to 2026-12-21"
     },
     {
       "id": "nse_deals",
@@ -104,9 +104,9 @@
       "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
       "status": "working",
       "notes": [],
-      "as_of": "2026-12-18",
-      "coverage": "2025-11-24 to 2026-12-18",
-      "rows": 38243
+      "as_of": "2026-12-21",
+      "coverage": "2025-11-24 to 2026-12-21",
+      "rows": 38457
     },
     {
       "id": "nse_sast_reg29",
@@ -115,9 +115,9 @@
       "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
       "status": "working",
       "notes": [],
-      "as_of": "2026-12-18",
-      "coverage": "2026-10-21 to 2026-12-18",
-      "rows": 594
+      "as_of": "2026-12-21",
+      "coverage": "2026-10-21 to 2026-12-21",
+      "rows": 595
     },
     {
       "id": "nse_pit",
@@ -126,11 +126,11 @@
       "url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
       "status": "working",
       "notes": [],
-      "as_of": "2026-12-18",
-      "coverage": "2026-09-01 to 2026-12-18",
-      "filings": 962,
-      "parsed_trades": 1796,
-      "xml_new": 14,
+      "as_of": "2026-12-21",
+      "coverage": "2026-09-01 to 2026-12-21",
+      "filings": 1003,
+      "parsed_trades": 1883,
+      "xml_new": 41,
       "xml_fail": 0
     },
     {
@@ -142,17 +142,17 @@
       "notes": [
         "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots."
       ],
-      "as_of": "2026-12-20",
-      "rows": 0,
+      "as_of": "2026-12-21",
+      "rows": 1710,
       "snapshots_kept": [
-        "2026-12-09",
         "2026-12-10",
         "2026-12-13",
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ]
     },
     {
@@ -169,8 +169,8 @@
       "publisher": "NSDL (for SEBI)",
       "url": "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
       "status": "working",
-      "as_of": "2026-11-30",
-      "coverage": "2017-01-15 to 2026-11-30"
+      "as_of": "2026-12-15",
+      "coverage": "2017-01-15 to 2026-12-15"
     },
     {
       "id": "nse_shp",
@@ -1506,48 +1506,53 @@
           "date": "2026-12-18",
           "equity_net": 2940.15,
           "debt_net": -129.9
+        },
+        {
+          "date": "2026-12-21",
+          "equity_net": 10426.67,
+          "debt_net": -466.8
         }
       ],
       "windows": {
         "1w": {
-          "value": 13940.71,
+          "value": 21873.84,
           "status": "ok",
           "observations": 5,
-          "first": "2026-12-14",
-          "last": "2026-12-18",
-          "start": "2026-12-12",
-          "end": "2026-12-18"
+          "first": "2026-12-15",
+          "last": "2026-12-21",
+          "start": "2026-12-15",
+          "end": "2026-12-21"
         },
         "1m": {
-          "value": 80943.85,
+          "value": 75334.23,
           "status": "ok",
-          "observations": 21,
-          "first": "2026-11-19",
-          "last": "2026-12-18",
-          "start": "2026-11-19",
-          "end": "2026-12-18"
+          "observations": 20,
+          "first": "2026-11-23",
+          "last": "2026-12-21",
+          "start": "2026-11-22",
+          "end": "2026-12-21"
         },
         "3m": {
-          "value": 137442.84,
+          "value": 143483.0,
           "status": "ok",
           "observations": 61,
-          "first": "2026-09-21",
-          "last": "2026-12-18",
-          "start": "2026-09-19",
-          "end": "2026-12-18"
+          "first": "2026-09-22",
+          "last": "2026-12-21",
+          "start": "2026-09-22",
+          "end": "2026-12-21"
         },
         "12m": {
-          "value": -113575.03,
+          "value": -105972.36,
           "status": "ok",
           "observations": 241,
-          "first": "2025-12-19",
-          "last": "2026-12-18",
-          "start": "2025-12-19",
-          "end": "2026-12-18"
+          "first": "2025-12-22",
+          "last": "2026-12-21",
+          "start": "2025-12-22",
+          "end": "2026-12-21"
         }
       },
-      "as_of": "2026-12-18",
-      "coverage": "2025-12-01 to 2026-12-18"
+      "as_of": "2026-12-21",
+      "coverage": "2025-12-01 to 2026-12-21"
     },
     "fiidii_nse": {
       "title": "FII and DII provisional cash-market flows (NSE)",
@@ -1650,94 +1655,99 @@
           "date": "2026-12-18",
           "fii_net": 4126.17,
           "dii_net": -150.79
+        },
+        {
+          "date": "2026-12-21",
+          "fii_net": -9429.67,
+          "dii_net": 7654.64
         }
       ],
       "windows": {
-        "available_days": 19,
-        "last": "2026-12-18",
+        "available_days": 20,
+        "last": "2026-12-21",
         "fii": {
           "1w": {
-            "value": 10393.43,
+            "value": -778.23,
             "status": "ok",
             "observations": 5,
-            "first": "2026-12-14",
-            "last": "2026-12-18",
-            "start": "2026-12-12",
-            "end": "2026-12-18"
+            "first": "2026-12-15",
+            "last": "2026-12-21",
+            "start": "2026-12-15",
+            "end": "2026-12-21"
           },
           "1m": {
-            "value": 44479.69,
+            "value": 24741.6,
             "status": "ok",
             "observations": 19,
-            "first": "2026-11-20",
-            "last": "2026-12-18",
-            "start": "2026-11-19",
-            "end": "2026-12-18"
+            "first": "2026-11-23",
+            "last": "2026-12-21",
+            "start": "2026-11-22",
+            "end": "2026-12-21"
           },
           "3m": {
             "value": null,
             "status": "insufficient_data",
-            "observations": 19,
+            "observations": 20,
             "min_required": 30,
-            "start": "2026-09-19",
-            "end": "2026-12-18"
+            "start": "2026-09-22",
+            "end": "2026-12-21"
           },
           "12m": {
             "value": null,
             "status": "insufficient_data",
-            "observations": 19,
+            "observations": 20,
             "min_required": 150,
-            "start": "2025-12-19",
-            "end": "2026-12-18"
+            "start": "2025-12-22",
+            "end": "2026-12-21"
           }
         },
         "dii": {
           "1w": {
-            "value": -890.28,
+            "value": 5952.03,
             "status": "ok",
             "observations": 5,
-            "first": "2026-12-14",
-            "last": "2026-12-18",
-            "start": "2026-12-12",
-            "end": "2026-12-18"
+            "first": "2026-12-15",
+            "last": "2026-12-21",
+            "start": "2026-12-15",
+            "end": "2026-12-21"
           },
           "1m": {
-            "value": 23955.4,
+            "value": 36469.84,
             "status": "ok",
             "observations": 19,
-            "first": "2026-11-20",
-            "last": "2026-12-18",
-            "start": "2026-11-19",
-            "end": "2026-12-18"
+            "first": "2026-11-23",
+            "last": "2026-12-21",
+            "start": "2026-11-22",
+            "end": "2026-12-21"
           },
           "3m": {
             "value": null,
             "status": "insufficient_data",
-            "observations": 19,
+            "observations": 20,
             "min_required": 30,
-            "start": "2026-09-19",
-            "end": "2026-12-18"
+            "start": "2026-09-22",
+            "end": "2026-12-21"
           },
           "12m": {
             "value": null,
             "status": "insufficient_data",
-            "observations": 19,
+            "observations": 20,
             "min_required": 150,
-            "start": "2025-12-19",
-            "end": "2026-12-18"
+            "start": "2025-12-22",
+            "end": "2026-12-21"
           }
         },
         "1w": {
           "status": "ok",
-          "fii_net": 10393.43,
-          "dii_net": -890.28,
+          "fii_net": -778.23,
+          "dii_net": 5952.03,
           "observations": 5,
-          "last": "2026-12-18",
-          "end": "2026-12-18"
+          "last": "2026-12-21",
+          "end": "2026-12-21"
         }
       },
-      "as_of": "2026-12-18",
-      "coverage": "2026-11-20 to 2026-12-18"
+      "as_of": "2026-12-21",
+      "coverage": "2026-11-20 to 2026-12-21"
     },
     "amfi": {
       "title": "Mutual fund net inflows by scheme category (AMFI monthly)",
@@ -2316,19 +2326,97 @@
         }
       ],
       "windows_by_category": {
-        "amfi_equity_schemes__mid_cap_fund": {
-          "name": "mid cap fund",
+        "amfi_equity_schemes__multi_cap_fund": {
+          "name": "multi cap fund",
           "section": "equity schemes",
           "windows": {
             "1m": {
-              "value": 3800.97,
+              "value": 1718.64,
               "status": "ok",
               "observations": 1,
               "from": "2026-11-30",
               "to": "2026-11-30"
             },
             "3m": {
-              "value": 16528.44,
+              "value": 8556.05,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-09-30",
+              "to": "2026-11-30"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 4,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_equity_schemes__value_fund": {
+          "name": "value fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": -502.49,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-11-30",
+              "to": "2026-11-30"
+            },
+            "3m": {
+              "value": 1344.63,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-09-30",
+              "to": "2026-11-30"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 4,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_equity_schemes__elss_tax_saver_fund": {
+          "name": "elss tax saver fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": -1283.38,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-11-30",
+              "to": "2026-11-30"
+            },
+            "3m": {
+              "value": -2523.39,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-09-30",
+              "to": "2026-11-30"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 4,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_exchange_traded_funds_etfs__equity_etf": {
+          "name": "equity etf",
+          "section": "exchange traded funds etfs",
+          "windows": {
+            "1m": {
+              "value": -824.53,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-11-30",
+              "to": "2026-11-30"
+            },
+            "3m": {
+              "value": 22109.21,
               "status": "ok",
               "observations": 3,
               "from": "2026-09-30",
@@ -2368,19 +2456,98 @@
             }
           }
         },
-        "amfi_equity_schemes__large_mid_cap_fund": {
-          "name": "large mid cap fund",
-          "section": "equity schemes",
+        "amfi_debt_schemes__liquid_fund": {
+          "name": "liquid fund",
+          "section": "debt schemes",
           "windows": {
             "1m": {
-              "value": 1263.97,
+              "value": 23944.85,
               "status": "ok",
               "observations": 1,
               "from": "2026-11-30",
               "to": "2026-11-30"
             },
             "3m": {
-              "value": 14019.43,
+              "value": -1264.61,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-09-30",
+              "to": "2026-11-30"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 4,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_equity_schemes__mid_cap_fund": {
+          "name": "mid cap fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": 3800.97,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-11-30",
+              "to": "2026-11-30"
+            },
+            "3m": {
+              "value": 16528.44,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-09-30",
+              "to": "2026-11-30"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 4,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_hybrid_schemes__arbitrage_fund": {
+          "name": "arbitrage fund",
+          "section": "hybrid schemes",
+          "windows": {
+            "1m": {
+              "value": 5845.29,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-11-30",
+              "to": "2026-11-30"
+            },
+            "3m": {
+              "value": 5817.8,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-09-30",
+              "to": "2026-11-30"
+            },
+            "12m": {
+              "value": 22882.38,
+              "status": "ok",
+              "observations": 12,
+              "from": "2025-12-31",
+              "to": "2026-11-30"
+            }
+          }
+        },
+        "amfi_equity_schemes__small_cap_fund": {
+          "name": "small cap fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": 5258.29,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-11-30",
+              "to": "2026-11-30"
+            },
+            "3m": {
+              "value": 20704.35,
               "status": "ok",
               "observations": 3,
               "from": "2026-09-30",
@@ -2420,19 +2587,19 @@
             }
           }
         },
-        "amfi_equity_schemes__small_cap_fund": {
-          "name": "small cap fund",
+        "amfi_equity_schemes__dividend_yield_fund": {
+          "name": "dividend yield fund",
           "section": "equity schemes",
           "windows": {
             "1m": {
-              "value": 5258.29,
+              "value": -173.55,
               "status": "ok",
               "observations": 1,
               "from": "2026-11-30",
               "to": "2026-11-30"
             },
             "3m": {
-              "value": 20704.35,
+              "value": -87.06,
               "status": "ok",
               "observations": 3,
               "from": "2026-09-30",
@@ -2446,19 +2613,45 @@
             }
           }
         },
-        "amfi_exchange_traded_funds_etfs__equity_etf": {
-          "name": "equity etf",
-          "section": "exchange traded funds etfs",
+        "amfi_equity_schemes__large_mid_cap_fund": {
+          "name": "large mid cap fund",
+          "section": "equity schemes",
           "windows": {
             "1m": {
-              "value": -824.53,
+              "value": 1263.97,
               "status": "ok",
               "observations": 1,
               "from": "2026-11-30",
               "to": "2026-11-30"
             },
             "3m": {
-              "value": 22109.21,
+              "value": 14019.43,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-09-30",
+              "to": "2026-11-30"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 4,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_equity_schemes__contra_fund": {
+          "name": "contra fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": -457.96,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-11-30",
+              "to": "2026-11-30"
+            },
+            "3m": {
+              "value": 1138.29,
               "status": "ok",
               "observations": 3,
               "from": "2026-09-30",
@@ -2551,137 +2744,6 @@
             }
           }
         },
-        "amfi_equity_schemes__dividend_yield_fund": {
-          "name": "dividend yield fund",
-          "section": "equity schemes",
-          "windows": {
-            "1m": {
-              "value": -173.55,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-11-30",
-              "to": "2026-11-30"
-            },
-            "3m": {
-              "value": -87.06,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-09-30",
-              "to": "2026-11-30"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 4,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_equity_schemes__elss_tax_saver_fund": {
-          "name": "elss tax saver fund",
-          "section": "equity schemes",
-          "windows": {
-            "1m": {
-              "value": -1283.38,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-11-30",
-              "to": "2026-11-30"
-            },
-            "3m": {
-              "value": -2523.39,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-09-30",
-              "to": "2026-11-30"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 4,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_equity_schemes__multi_cap_fund": {
-          "name": "multi cap fund",
-          "section": "equity schemes",
-          "windows": {
-            "1m": {
-              "value": 1718.64,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-11-30",
-              "to": "2026-11-30"
-            },
-            "3m": {
-              "value": 8556.05,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-09-30",
-              "to": "2026-11-30"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 4,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_equity_schemes__contra_fund": {
-          "name": "contra fund",
-          "section": "equity schemes",
-          "windows": {
-            "1m": {
-              "value": -457.96,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-11-30",
-              "to": "2026-11-30"
-            },
-            "3m": {
-              "value": 1138.29,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-09-30",
-              "to": "2026-11-30"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 4,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_hybrid_schemes__arbitrage_fund": {
-          "name": "arbitrage fund",
-          "section": "hybrid schemes",
-          "windows": {
-            "1m": {
-              "value": 5845.29,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-11-30",
-              "to": "2026-11-30"
-            },
-            "3m": {
-              "value": 5817.8,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-09-30",
-              "to": "2026-11-30"
-            },
-            "12m": {
-              "value": 22882.38,
-              "status": "ok",
-              "observations": 12,
-              "from": "2025-12-31",
-              "to": "2026-11-30"
-            }
-          }
-        },
         "amfi_exchange_traded_funds_etfs__gold_etf": {
           "name": "gold etf",
           "section": "exchange traded funds etfs",
@@ -2695,58 +2757,6 @@
             },
             "3m": {
               "value": 17001.41,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-09-30",
-              "to": "2026-11-30"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 4,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_debt_schemes__liquid_fund": {
-          "name": "liquid fund",
-          "section": "debt schemes",
-          "windows": {
-            "1m": {
-              "value": 23944.85,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-11-30",
-              "to": "2026-11-30"
-            },
-            "3m": {
-              "value": -1264.61,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-09-30",
-              "to": "2026-11-30"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 4,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_equity_schemes__value_fund": {
-          "name": "value fund",
-          "section": "equity schemes",
-          "windows": {
-            "1m": {
-              "value": -502.49,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-11-30",
-              "to": "2026-11-30"
-            },
-            "3m": {
-              "value": 1344.63,
               "status": "ok",
               "observations": 3,
               "from": "2026-09-30",
@@ -2807,420 +2817,420 @@
       "source_url": "https://www.fpi.nsdl.co.in/web/Reports/FPI_Fortnightly_Selection.aspx",
       "label": "VERIFIED FACT",
       "latest": {
-        "period_start": "2026-11-16",
-        "period_end": "2026-11-30",
+        "period_start": "2026-12-01",
+        "period_end": "2026-12-15",
         "top_in": {
           "industry": "Financial Services",
           "industry_id": "financial_services",
-          "value": 40216.0,
-          "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html"
+          "value": 24332.0,
+          "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html"
         },
         "top_out": {
-          "industry": "Metals & Mining",
-          "industry_id": "metals_mining",
-          "value": -4446.0,
-          "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html"
+          "industry": "Power",
+          "industry_id": "power",
+          "value": -18414.0,
+          "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html"
         },
         "flows": [
           {
             "industry_id": "financial_services",
             "industry": "Financial Services",
-            "value": 40216.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 24332.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "consumer_services",
             "industry": "Consumer Services",
-            "value": 6489.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
-            "label": "VERIFIED FACT"
-          },
-          {
-            "industry_id": "automobile_and_auto_components",
-            "industry": "Automobile and Auto Components",
-            "value": 6223.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
-            "label": "VERIFIED FACT"
-          },
-          {
-            "industry_id": "others",
-            "industry": "Others",
-            "value": 4021.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 8587.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "information_technology",
             "industry": "Information Technology",
-            "value": 3949.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
-            "label": "VERIFIED FACT"
-          },
-          {
-            "industry_id": "healthcare",
-            "industry": "Healthcare",
-            "value": 3934.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 6500.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "fast_moving_consumer_goods",
             "industry": "Fast Moving Consumer Goods",
-            "value": 3410.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 4117.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
-            "industry_id": "telecommunication",
-            "industry": "Telecommunication",
-            "value": 2877.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "industry_id": "healthcare",
+            "industry": "Healthcare",
+            "value": 3281.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
-            "industry_id": "oil_gas_consumable_fuels",
-            "industry": "Oil, Gas & Consumable Fuels",
-            "value": 2415.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "industry_id": "automobile_and_auto_components",
+            "industry": "Automobile and Auto Components",
+            "value": 1709.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
-            "industry_id": "services",
-            "industry": "Services",
-            "value": 1719.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
-            "label": "VERIFIED FACT"
-          },
-          {
-            "industry_id": "consumer_durables",
-            "industry": "Consumer Durables",
-            "value": 1416.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
-            "label": "VERIFIED FACT"
-          },
-          {
-            "industry_id": "power",
-            "industry": "Power",
-            "value": 1210.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "industry_id": "others",
+            "industry": "Others",
+            "value": 1372.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "realty",
             "industry": "Realty",
-            "value": 798.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
-            "label": "VERIFIED FACT"
-          },
-          {
-            "industry_id": "construction",
-            "industry": "Construction",
-            "value": 693.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
-            "label": "VERIFIED FACT"
-          },
-          {
-            "industry_id": "construction_materials",
-            "industry": "Construction Materials",
-            "value": 384.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 679.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "media_entertainment_publication",
             "industry": "Media, Entertainment & Publication",
-            "value": 154.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 326.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
-            "industry_id": "chemicals",
-            "industry": "Chemicals",
-            "value": 66.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "industry_id": "construction_materials",
+            "industry": "Construction Materials",
+            "value": 207.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
+            "label": "VERIFIED FACT"
+          },
+          {
+            "industry_id": "textiles",
+            "industry": "Textiles",
+            "value": 136.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "sovereign",
             "industry": "Sovereign",
             "value": 0.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
-            "label": "VERIFIED FACT"
-          },
-          {
-            "industry_id": "forest_materials",
-            "industry": "Forest Materials",
-            "value": -6.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
-            "label": "VERIFIED FACT"
-          },
-          {
-            "industry_id": "diversified",
-            "industry": "Diversified",
-            "value": -25.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "utilities",
             "industry": "Utilities",
-            "value": -52.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": -4.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
-            "industry_id": "textiles",
-            "industry": "Textiles",
-            "value": -278.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "industry_id": "diversified",
+            "industry": "Diversified",
+            "value": -8.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
+            "label": "VERIFIED FACT"
+          },
+          {
+            "industry_id": "forest_materials",
+            "industry": "Forest Materials",
+            "value": -11.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
+            "label": "VERIFIED FACT"
+          },
+          {
+            "industry_id": "consumer_durables",
+            "industry": "Consumer Durables",
+            "value": -672.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "capital_goods",
             "industry": "Capital Goods",
-            "value": -2970.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": -857.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
+            "label": "VERIFIED FACT"
+          },
+          {
+            "industry_id": "construction",
+            "industry": "Construction",
+            "value": -881.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
+            "label": "VERIFIED FACT"
+          },
+          {
+            "industry_id": "telecommunication",
+            "industry": "Telecommunication",
+            "value": -891.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
+            "label": "VERIFIED FACT"
+          },
+          {
+            "industry_id": "chemicals",
+            "industry": "Chemicals",
+            "value": -1052.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "metals_mining",
             "industry": "Metals & Mining",
-            "value": -4446.0,
-            "period_start": "2026-11-16",
-            "period_end": "2026-11-30",
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": -1241.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
+            "label": "VERIFIED FACT"
+          },
+          {
+            "industry_id": "services",
+            "industry": "Services",
+            "value": -2152.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
+            "label": "VERIFIED FACT"
+          },
+          {
+            "industry_id": "oil_gas_consumable_fuels",
+            "industry": "Oil, Gas & Consumable Fuels",
+            "value": -3063.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
+            "label": "VERIFIED FACT"
+          },
+          {
+            "industry_id": "power",
+            "industry": "Power",
+            "value": -18414.0,
+            "period_start": "2026-12-01",
+            "period_end": "2026-12-15",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           }
         ]
       },
       "auc": {
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-15",
         "rows": [
           {
             "industry_id": "automobile_and_auto_components",
             "industry": "Automobile and Auto Components",
-            "value": 552785.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 563158.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "capital_goods",
             "industry": "Capital Goods",
-            "value": 459468.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 456974.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "chemicals",
             "industry": "Chemicals",
-            "value": 121640.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 122161.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "construction",
             "industry": "Construction",
-            "value": 129011.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 129852.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "construction_materials",
             "industry": "Construction Materials",
-            "value": 108314.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 103289.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "consumer_durables",
             "industry": "Consumer Durables",
-            "value": 190948.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 192633.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "consumer_services",
             "industry": "Consumer Services",
-            "value": 330829.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 349194.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "diversified",
             "industry": "Diversified",
-            "value": 3452.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 3433.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "fast_moving_consumer_goods",
             "industry": "Fast Moving Consumer Goods",
-            "value": 295314.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 294264.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "financial_services",
             "industry": "Financial Services",
-            "value": 2389078.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 2402492.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "forest_materials",
             "industry": "Forest Materials",
-            "value": 989.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 973.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "healthcare",
             "industry": "Healthcare",
-            "value": 584546.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 617268.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "information_technology",
             "industry": "Information Technology",
-            "value": 426959.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 460864.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "media_entertainment_publication",
             "industry": "Media, Entertainment & Publication",
-            "value": 12697.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 12814.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "metals_mining",
             "industry": "Metals & Mining",
-            "value": 261584.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 251675.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "oil_gas_consumable_fuels",
             "industry": "Oil, Gas & Consumable Fuels",
-            "value": 475145.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 446158.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "others",
             "industry": "Others",
-            "value": 38199.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 39683.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "power",
             "industry": "Power",
-            "value": 244835.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 215616.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "realty",
             "industry": "Realty",
-            "value": 132824.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 131164.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "services",
             "industry": "Services",
-            "value": 204670.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 199533.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "sovereign",
             "industry": "Sovereign",
             "value": 0.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "telecommunication",
             "industry": "Telecommunication",
-            "value": 403655.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 385556.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "textiles",
             "industry": "Textiles",
-            "value": 21489.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 22142.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "total",
             "industry": "total",
-            "value": 7390876.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 7403362.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           },
           {
             "industry_id": "utilities",
             "industry": "Utilities",
-            "value": 2443.0,
-            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Nov302026.html",
+            "value": 2467.0,
+            "source_url": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/FIIInvestSector_Dec152026.html",
             "label": "VERIFIED FACT"
           }
         ]
       },
-      "coverage": "2017-01-15 to 2026-11-30"
+      "coverage": "2017-01-15 to 2026-12-15"
     },
     "mf_allocation": {
       "status": "partial",
@@ -5072,67 +5082,11 @@
       "note": "Only trades reported as bulk (about 0.5% of shares) or in the block window. Many names are brokers or proprietary desks. Window: last 30 days from the as-of date.",
       "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
       "label": "VERIFIED FACT",
-      "from": "2026-11-18",
-      "to": "2026-12-18",
-      "count": 7462,
+      "from": "2026-11-21",
+      "to": "2026-12-21",
+      "count": 7082,
       "top_buys": [
         {
-          "date": "2026-11-19",
-          "symbol": "IIFLCAPS",
-          "name": "IIFL CAPITAL SERVICES LTD",
-          "client": "FIH MAURITIUS INVESTMENTS LTD",
-          "group": null,
-          "side": "BUY",
-          "quantity": 44000000.0,
-          "price": 350.0,
-          "amount_inr_cr": 1540.0,
-          "kind": "block",
-          "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
-          "label": "VERIFIED FACT"
-        },
-        {
-          "date": "2026-11-19",
-          "symbol": "IIFLCAPS",
-          "name": "IIFL CAPITAL SERVICES LTD",
-          "client": "FIH MAURITIUS INVESTMENTS LTD",
-          "group": null,
-          "side": "BUY",
-          "quantity": 44000000.0,
-          "price": 350.0,
-          "amount_inr_cr": 1540.0,
-          "kind": "bulk",
-          "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
-          "label": "VERIFIED FACT"
-        },
-        {
-          "date": "2026-11-19",
-          "symbol": "IIFLCAPS",
-          "name": "IIFL CAPITAL SERVICES LTD",
-          "client": "FIH MAURITIUS INVESTMENTS LTD",
-          "group": "Fih Mauritius Investments Ltd",
-          "side": "BUY",
-          "quantity": 44000000.0,
-          "price": 350.0,
-          "amount_inr_cr": 1540.0,
-          "kind": "block",
-          "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
-          "label": "VERIFIED FACT"
-        },
-        {
-          "date": "2026-11-19",
-          "symbol": "IIFLCAPS",
-          "name": "IIFL CAPITAL SERVICES LTD",
-          "client": "FIH MAURITIUS INVESTMENTS LTD",
-          "group": "Fih Mauritius Investments Ltd",
-          "side": "BUY",
-          "quantity": 44000000.0,
-          "price": 350.0,
-          "amount_inr_cr": 1540.0,
-          "kind": "bulk",
-          "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
-          "label": "VERIFIED FACT"
-        },
-        {
           "date": "2026-11-30",
           "symbol": "ABCAPITAL",
           "name": "Aditya Birla Capital Ltd.",
@@ -5240,6 +5194,62 @@
           "quantity": 14157433.0,
           "price": 512.06,
           "amount_inr_cr": 724.9455,
+          "kind": "bulk",
+          "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+          "label": "VERIFIED FACT"
+        },
+        {
+          "date": "2026-12-10",
+          "symbol": "MPHASIS",
+          "name": "MphasiS Ltd.",
+          "client": "ICICI PRUDENTIAL MUTUAL FUND",
+          "group": "ICICI group (ICICI Prudential AMC, ICICI Prudential Life, ICICI Lombard)",
+          "side": "BUY",
+          "quantity": 2673000.0,
+          "price": 2450.1,
+          "amount_inr_cr": 654.91173,
+          "kind": "block",
+          "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+          "label": "VERIFIED FACT"
+        },
+        {
+          "date": "2026-12-10",
+          "symbol": "MPHASIS",
+          "name": "MphasiS Ltd.",
+          "client": "ICICI PRUDENTIAL MUTUAL FUND",
+          "group": "ICICI group (ICICI Prudential AMC, ICICI Prudential Life, ICICI Lombard)",
+          "side": "BUY",
+          "quantity": 2673000.0,
+          "price": 2450.1,
+          "amount_inr_cr": 654.91173,
+          "kind": "bulk",
+          "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+          "label": "VERIFIED FACT"
+        },
+        {
+          "date": "2026-12-10",
+          "symbol": "MPHASIS",
+          "name": "MphasiS Limited",
+          "client": "ICICI PRUDENTIAL MUTUAL FUND",
+          "group": null,
+          "side": "BUY",
+          "quantity": 2673000.0,
+          "price": 2450.1,
+          "amount_inr_cr": 654.9117,
+          "kind": "block",
+          "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+          "label": "VERIFIED FACT"
+        },
+        {
+          "date": "2026-12-10",
+          "symbol": "MPHASIS",
+          "name": "MphasiS Limited",
+          "client": "ICICI PRUDENTIAL MUTUAL FUND",
+          "group": null,
+          "side": "BUY",
+          "quantity": 2673000.0,
+          "price": 2450.1,
+          "amount_inr_cr": 654.9117,
           "kind": "bulk",
           "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
           "label": "VERIFIED FACT"
@@ -5331,6 +5341,34 @@
           "label": "VERIFIED FACT"
         },
         {
+          "date": "2026-12-21",
+          "symbol": "ADANIENT",
+          "name": "Adani Enterprises Limited",
+          "client": "GOLDMAN SACHS TRUST II GOLDMAN SACHS GQG PARTNERS INTL OPPORTUNITIES FUND",
+          "group": null,
+          "side": "SELL",
+          "quantity": 22154316.0,
+          "price": 2183.57,
+          "amount_inr_cr": 4837.55,
+          "kind": "bulk",
+          "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+          "label": "VERIFIED FACT"
+        },
+        {
+          "date": "2026-12-21",
+          "symbol": "ADANIENT",
+          "name": "Adani Enterprises Ltd.",
+          "client": "GOLDMAN SACHS TRUST II GOLDMAN SACHS GQG PARTNERS INTL OPPORTUNITIES FUND",
+          "group": "Goldman Sachs Asset Management",
+          "side": "SELL",
+          "quantity": 22154316.0,
+          "price": 2183.57,
+          "amount_inr_cr": 4837.5499788,
+          "kind": "bulk",
+          "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+          "label": "VERIFIED FACT"
+        },
+        {
           "date": "2026-11-26",
           "symbol": "SCHAEFFLER",
           "name": "Schaeffler India Ltd",
@@ -5382,40 +5420,12 @@
           "quantity": 10159738.0,
           "price": 3493.0,
           "amount_inr_cr": 3548.7964834,
-          "kind": "bulk",
-          "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
-          "label": "VERIFIED FACT"
-        },
-        {
-          "date": "2026-11-26",
-          "symbol": "LGEINDIA",
-          "name": "LG Electronics India Ltd.",
-          "client": "LG ELECTRONICS INC",
-          "group": "Lg Electronics Inc",
-          "side": "SELL",
-          "quantity": 13575447.0,
-          "price": 1765.28,
-          "amount_inr_cr": 2396.446508,
-          "kind": "bulk",
-          "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
-          "label": "VERIFIED FACT"
-        },
-        {
-          "date": "2026-11-26",
-          "symbol": "LGEINDIA",
-          "name": "LG Electronics India Ltd",
-          "client": "LG ELECTRONICS INC",
-          "group": null,
-          "side": "SELL",
-          "quantity": 13575447.0,
-          "price": 1765.28,
-          "amount_inr_cr": 2396.4465,
           "kind": "bulk",
           "source_url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
           "label": "VERIFIED FACT"
         }
       ],
-      "coverage_all": "2025-11-24 to 2026-12-18"
+      "coverage_all": "2025-11-24 to 2026-12-21"
     }
   },
   "insider": {
@@ -5424,8 +5434,8 @@
       "note": "SEBI PIT Regulation 7(2) filings on NSE. Quantities and values come from each filing's official XBRL, not from an AI summary. A cluster means several different people reported buying the same company in a short window; it is not a recommendation.",
       "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
       "label": "REPORTED ANNOUNCEMENT",
-      "filings_listed": 962,
-      "trades_parsed": 1796,
+      "filings_listed": 1003,
+      "trades_parsed": 1883,
       "top_buys": [
         {
           "symbol": "CRAFTSMAN",
@@ -5556,6 +5566,22 @@
           "label": "REPORTED ANNOUNCEMENT"
         },
         {
+          "symbol": "SUDARCOLOR",
+          "company": "SUDARSHAN COLORANTS INDIA LIMITED",
+          "person": "Sudarshan Chemical Industries Limited",
+          "category": "Promoter",
+          "side": "BUY",
+          "txn_type": "Buy",
+          "quantity": 1927000.0,
+          "value_inr_cr": 69.9597,
+          "mode": "Market Purchase",
+          "trade_from": "2026-12-16",
+          "trade_to": "2026-12-16",
+          "filing_date": "2026-12-21",
+          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/IT_1243_WebXMLFile_20261221_165534600.xml",
+          "label": "REPORTED ANNOUNCEMENT"
+        },
+        {
           "symbol": "FINCABLES",
           "company": "FINOLEX CABLES LIMITED",
           "person": "Orbit Electricals Private Limited",
@@ -5601,22 +5627,6 @@
           "trade_to": "2026-11-19",
           "filing_date": "2026-11-20",
           "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/IT_2266_WebXMLFile_20261120_185257406.xml",
-          "label": "REPORTED ANNOUNCEMENT"
-        },
-        {
-          "symbol": "HAVELLS",
-          "company": "HAVELLS INDIA LIMITED",
-          "person": "QRG Investments and Holdings Limited",
-          "category": "Promoter",
-          "side": "BUY",
-          "txn_type": "Buy",
-          "quantity": 374060.0,
-          "value_inr_cr": 43.3891,
-          "mode": "Market Purchase",
-          "trade_from": "2026-11-13",
-          "trade_to": "2026-11-13",
-          "filing_date": "2026-11-14",
-          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/IT_1931_WebXMLFile_20261114_173842583.xml",
           "label": "REPORTED ANNOUNCEMENT"
         }
       ],
@@ -5896,6 +5906,22 @@
           "note": "21 different people reported buying in a 14-day window."
         },
         {
+          "symbol": "DIAMINESQ",
+          "company": "DIAMINES & CHEMICALS LIMITED",
+          "people": [
+            "Amit M Mehta",
+            "Cherry A Mehta",
+            "Finorga India Private Limited",
+            "Perfo Chem (India) Pvt. Ltd",
+            "S Amit Speciality Chemicals Pvt. Ltd."
+          ],
+          "filings": 19,
+          "from": "2026-12-08",
+          "to": "2026-12-18",
+          "value_inr_cr": 0.2588,
+          "note": "5 different people reported buying in a 14-day window."
+        },
+        {
           "symbol": "DMART",
           "company": "AVENUE SUPERMARTS LIMITED",
           "people": [
@@ -5940,22 +5966,6 @@
           "to": "2026-12-03",
           "value_inr_cr": 1.2262,
           "note": "6 different people reported buying in a 14-day window."
-        },
-        {
-          "symbol": "DIAMINESQ",
-          "company": "DIAMINES & CHEMICALS LIMITED",
-          "people": [
-            "Amit M Mehta",
-            "Cherry A Mehta",
-            "Finorga India Private Limited",
-            "Perfo Chem (India) Pvt. Ltd",
-            "S Amit Speciality Chemicals Pvt. Ltd."
-          ],
-          "filings": 15,
-          "from": "2026-12-08",
-          "to": "2026-12-16",
-          "value_inr_cr": 0.2447,
-          "note": "5 different people reported buying in a 14-day window."
         },
         {
           "symbol": "ADSL",
@@ -6115,7 +6125,7 @@
       "note": "Exchange disclosures under SAST Regulation 29. Percentages and share counts are as filed.",
       "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
       "label": "REPORTED ANNOUNCEMENT",
-      "count": 594,
+      "count": 595,
       "recent_acquisitions": [
         {
           "symbol": "SAMHI",
@@ -6933,11 +6943,132 @@
       "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
       "label": "REPORTED ANNOUNCEMENT",
       "status": "ok",
-      "as_of": "2026-12-20",
-      "prev": "2026-12-18",
+      "as_of": "2026-12-21",
+      "prev": "2026-12-20",
       "rising": [],
       "falling": [],
-      "largest": []
+      "largest": [
+        {
+          "company": "Era Infra Engineering Limited",
+          "date": "2026-12-21",
+          "pct_shares_pledged": 95.4,
+          "num_shares_pledged": 207241975.0,
+          "pct_promoter_holding": 71.43,
+          "shp_as_of": "2026-09-30",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
+          "label": "REPORTED ANNOUNCEMENT"
+        },
+        {
+          "company": "DQ Entertainment (International) Limited",
+          "date": "2026-12-21",
+          "pct_shares_pledged": 75.67,
+          "num_shares_pledged": 59896984.0,
+          "pct_promoter_holding": 75.0,
+          "shp_as_of": "2023-09-30",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
+          "label": "REPORTED ANNOUNCEMENT"
+        },
+        {
+          "company": "Ankit Metal & Power Limited",
+          "date": "2026-12-21",
+          "pct_shares_pledged": 71.39,
+          "num_shares_pledged": 100734635.0,
+          "pct_promoter_holding": 71.02,
+          "shp_as_of": "2024-03-31",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
+          "label": "REPORTED ANNOUNCEMENT"
+        },
+        {
+          "company": "Parenteral Drugs (India) Limited",
+          "date": "2026-12-21",
+          "pct_shares_pledged": 70.58,
+          "num_shares_pledged": 20744353.0,
+          "pct_promoter_holding": 73.29,
+          "shp_as_of": "2022-03-31",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
+          "label": "REPORTED ANNOUNCEMENT"
+        },
+        {
+          "company": "Impex Ferro Tech Limited",
+          "date": "2026-12-21",
+          "pct_shares_pledged": 69.89,
+          "num_shares_pledged": 60923791.0,
+          "pct_promoter_holding": 69.1,
+          "shp_as_of": "2025-03-31",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
+          "label": "REPORTED ANNOUNCEMENT"
+        },
+        {
+          "company": "Indo Tech Transformers Limited",
+          "date": "2026-12-21",
+          "pct_shares_pledged": 62.06,
+          "num_shares_pledged": 6590493.0,
+          "pct_promoter_holding": 70.29,
+          "shp_as_of": "2026-09-30",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
+          "label": "REPORTED ANNOUNCEMENT"
+        },
+        {
+          "company": "B. L. Kashyap and Sons Limited",
+          "date": "2026-12-21",
+          "pct_shares_pledged": 61.76,
+          "num_shares_pledged": 139228728.0,
+          "pct_promoter_holding": 61.73,
+          "shp_as_of": "2026-09-30",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
+          "label": "REPORTED ANNOUNCEMENT"
+        },
+        {
+          "company": "Unity Infraprojects Limited",
+          "date": "2026-12-21",
+          "pct_shares_pledged": 60.52,
+          "num_shares_pledged": 73145703.0,
+          "pct_promoter_holding": 60.3,
+          "shp_as_of": "2019-12-31",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
+          "label": "REPORTED ANNOUNCEMENT"
+        },
+        {
+          "company": "Bedmutha Industries Limited",
+          "date": "2026-12-21",
+          "pct_shares_pledged": 59.93,
+          "num_shares_pledged": 19327062.0,
+          "pct_promoter_holding": 57.09,
+          "shp_as_of": "2026-09-30",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
+          "label": "REPORTED ANNOUNCEMENT"
+        },
+        {
+          "company": "Future Market Networks Limited",
+          "date": "2026-12-21",
+          "pct_shares_pledged": 58.84,
+          "num_shares_pledged": 37422872.0,
+          "pct_promoter_holding": 69.95,
+          "shp_as_of": "2026-09-30",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
+          "label": "REPORTED ANNOUNCEMENT"
+        },
+        {
+          "company": "Goa Carbon Limited",
+          "date": "2026-12-21",
+          "pct_shares_pledged": 58.78,
+          "num_shares_pledged": 5312544.0,
+          "pct_promoter_holding": 59.72,
+          "shp_as_of": "2026-09-30",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
+          "label": "REPORTED ANNOUNCEMENT"
+        },
+        {
+          "company": "Blue Blends (I) Limited",
+          "date": "2026-12-21",
+          "pct_shares_pledged": 58.71,
+          "num_shares_pledged": 11527545.0,
+          "pct_promoter_holding": 94.87,
+          "shp_as_of": "2026-09-30",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
+          "label": "REPORTED ANNOUNCEMENT"
+        }
+      ]
     }
   },
   "analyst_notes": {
