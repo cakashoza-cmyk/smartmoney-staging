@@ -18,9 +18,9 @@
     "status": "working",
     "notes": [],
     "latest_attempt_ok": true,
-    "as_of": "2026-12-21",
-    "coverage": "2025-12-01 to 2026-12-21",
-    "rows": 256,
+    "as_of": "2026-12-22",
+    "coverage": "2025-12-01 to 2026-12-22",
+    "rows": 257,
     "months_fetched": 2
   },
   {
@@ -32,9 +32,9 @@
     "notes": [
       "NSE publishes only the latest session via this public API; history is accumulated run by run."
     ],
-    "as_of": "2026-12-21",
-    "rows": 20,
-    "coverage": "2026-11-20 to 2026-12-21"
+    "as_of": "2026-12-22",
+    "rows": 21,
+    "coverage": "2026-11-20 to 2026-12-22"
   },
   {
     "id": "nse_deals",
@@ -43,9 +43,9 @@
     "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-21",
-    "coverage": "2025-11-24 to 2026-12-21",
-    "rows": 38457
+    "as_of": "2026-12-22",
+    "coverage": "2025-11-24 to 2026-12-22",
+    "rows": 38789
   },
   {
     "id": "nse_sast_reg29",
@@ -65,11 +65,11 @@
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-21",
-    "coverage": "2026-09-01 to 2026-12-21",
-    "filings": 1003,
-    "parsed_trades": 1883,
-    "xml_new": 41,
+    "as_of": "2026-12-22",
+    "coverage": "2026-09-01 to 2026-12-22",
+    "filings": 1046,
+    "parsed_trades": 2001,
+    "xml_new": 43,
     "xml_fail": 0
   },
   {
@@ -81,17 +81,17 @@
     "notes": [
       "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots."
     ],
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "rows": 1710,
     "snapshots_kept": [
-      "2026-12-10",
       "2026-12-13",
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
       "2026-12-20",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ]
   },
   {
