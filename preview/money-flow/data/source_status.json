@@ -16,50 +16,48 @@
     "publisher": "NSDL (for SEBI)",
     "url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
     "status": "working",
-    "notes": [
-      "Latest page failed: https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx -> 404: HTTP 404",
-      "Archive 2026-11-30 failed: https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx -> 404: HTTP 404",
-      "Archive 2026-12-31 failed: https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx -> 404: HTTP 404"
-    ],
-    "latest_attempt_ok": false,
-    "as_of": "2026-12-23",
-    "coverage": "2025-12-01 to 2026-12-23",
-    "rows": 258,
-    "months_fetched": 0
+    "notes": [],
+    "latest_attempt_ok": true,
+    "as_of": "2026-12-24",
+    "coverage": "2025-12-01 to 2026-12-24",
+    "rows": 259,
+    "months_fetched": 2
   },
   {
     "id": "nse_fiidii",
     "name": "NSE provisional FII/DII cash-market flows",
     "publisher": "NSE",
     "url": "https://www.nseindia.com/reports/fii-dii",
-    "status": "working",
+    "status": "blocked",
     "notes": [
-      "NSE publishes only the latest session via this public API; history is accumulated run by run."
+      "NSE publishes only the latest session via this public API; history is accumulated run by run.",
+      "Fetch failed: https://www.nseindia.com/api/fiidiiTradeReact -> None: https://www.nseindia.com/api/fiidiiTradeReact -> 403: forbidden"
     ],
     "as_of": "2026-12-24",
-    "rows": 23,
-    "coverage": "2026-11-20 to 2026-12-24"
+    "coverage": "2026-11-20 to 2026-12-24",
+    "rows": 23
   },
   {
     "id": "nse_deals",
     "name": "NSE bulk and block deals",
     "publisher": "NSE",
     "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
-    "status": "working",
-    "notes": [],
-    "as_of": "2026-12-24",
-    "coverage": "2025-11-24 to 2026-12-24",
-    "rows": 39563
+    "status": "blocked",
+    "notes": [
+      "bulk 2026-12-12..https://www.nseindia.com/api/historicalOR/bulk-block-short-deals?optionType=bulk_deals&from=12-12-2026&to=18-12-2026&csv=true -> None: https://www.nseindia.com/api/historicalOR/bulk-block-short-deals?optionType=bulk_deals&from=12-12-2026&to=18-12-2026&csv=true -> 403: forbidden: https://www.nseindia.com/api/historicalOR/bulk-block-short-deals?optionType=bulk_deals&from=12-12-2026&to=18-12-2026&csv=true -> None: https://www.nseindia.com/api/historicalOR/bulk-block-short-deals?optionType=bulk_deals&from=12-12-2026&to=18-12-2026&csv=true -> 403: forbidden",
+      "cannot access local variable 'e' where it is not associated with a value"
+    ]
   },
   {
     "id": "nse_sast_reg29",
     "name": "NSE SAST Regulation 29 disclosures",
     "publisher": "NSE",
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
-    "status": "working",
-    "notes": [],
+    "status": "blocked",
+    "notes": [
+      "https://www.nseindia.com/api/corporate-sast-reg29?index=equities&from_date=11-11-2026&to_date=26-12-2026 -> None: https://www.nseindia.com/api/corporate-sast-reg29?index=equities&from_date=11-11-2026&to_date=26-12-2026 -> 403: forbidden"
+    ],
     "as_of": "2026-12-24",
-    "coverage": "2026-10-21 to 2026-12-24",
     "rows": 599
   },
   {
@@ -67,36 +65,24 @@
     "name": "NSE PIT (insider) Regulation 7(2) filings + XBRL",
     "publisher": "NSE",
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
-    "status": "working",
-    "notes": [],
-    "as_of": "2026-12-24",
-    "coverage": "2026-09-01 to 2026-12-24",
+    "status": "blocked",
+    "notes": [
+      "https://www.nseindia.com/api/corporates-pit-gg?index=equities&from_date=05-12-2026&to_date=26-12-2026 -> None: https://www.nseindia.com/api/corporates-pit-gg?index=equities&from_date=05-12-2026&to_date=26-12-2026 -> 403: forbidden"
+    ],
     "filings": 1144,
-    "parsed_trades": 2212,
-    "xml_new": 57,
-    "xml_fail": 0
+    "parsed_trades": 2212
   },
   {
     "id": "nse_pledges",
     "name": "NSE promoter pledged-share disclosures (Reg. 31 book)",
     "publisher": "NSE",
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-    "status": "working",
+    "status": "blocked",
     "notes": [
-      "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots."
+      "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots.",
+      "https://www.nseindia.com/api/corporate-pledgedata?index=equities&from_date=26-11-2026&to_date=26-12-2026 -> None: https://www.nseindia.com/api/corporate-pledgedata?index=equities&from_date=26-11-2026&to_date=26-12-2026 -> 403: forbidden"
     ],
-    "as_of": "2026-12-24",
-    "rows": 1710,
-    "snapshots_kept": [
-      "2026-12-16",
-      "2026-12-17",
-      "2026-12-18",
-      "2026-12-20",
-      "2026-12-21",
-      "2026-12-22",
-      "2026-12-23",
-      "2026-12-24"
-    ]
+    "as_of": "2026-12-24"
   },
   {
     "id": "amfi_monthly",
