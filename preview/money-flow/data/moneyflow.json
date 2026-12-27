@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-26 01:08 IST",
+    "generated_at": "2026-12-27 12:38 IST",
     "timezone": "Asia/Calcutta",
     "disclaimer": "For educational and research purposes only; not investment advice; users must make their own decisions under their own registrations. Not a recommendation to buy, sell or hold any security. The author is not a SEBI-registered investment adviser or research analyst. Figures describe where disclosed money went; they are not a view on returns.",
     "universe": {
@@ -89,36 +89,34 @@
       "name": "NSE provisional FII/DII cash-market flows",
       "publisher": "NSE",
       "url": "https://www.nseindia.com/reports/fii-dii",
-      "status": "blocked",
+      "status": "working",
       "notes": [
-        "NSE publishes only the latest session via this public API; history is accumulated run by run.",
-        "Fetch failed: https://www.nseindia.com/api/fiidiiTradeReact -> None: https://www.nseindia.com/api/fiidiiTradeReact -> 403: forbidden"
+        "NSE publishes only the latest session via this public API; history is accumulated run by run."
       ],
       "as_of": "2026-12-24",
-      "coverage": "2026-11-20 to 2026-12-24",
-      "rows": 23
+      "rows": 23,
+      "coverage": "2026-11-20 to 2026-12-24"
     },
     {
       "id": "nse_deals",
       "name": "NSE bulk and block deals",
       "publisher": "NSE",
       "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
-      "status": "blocked",
-      "notes": [
-        "bulk 2026-12-12..https://www.nseindia.com/api/historicalOR/bulk-block-short-deals?optionType=bulk_deals&from=12-12-2026&to=18-12-2026&csv=true -> None: https://www.nseindia.com/api/historicalOR/bulk-block-short-deals?optionType=bulk_deals&from=12-12-2026&to=18-12-2026&csv=true -> 403: forbidden: https://www.nseindia.com/api/historicalOR/bulk-block-short-deals?optionType=bulk_deals&from=12-12-2026&to=18-12-2026&csv=true -> None: https://www.nseindia.com/api/historicalOR/bulk-block-short-deals?optionType=bulk_deals&from=12-12-2026&to=18-12-2026&csv=true -> 403: forbidden",
-        "cannot access local variable 'e' where it is not associated with a value"
-      ]
+      "status": "working",
+      "notes": [],
+      "as_of": "2026-12-24",
+      "coverage": "2025-11-24 to 2026-12-24",
+      "rows": 39563
     },
     {
       "id": "nse_sast_reg29",
       "name": "NSE SAST Regulation 29 disclosures",
       "publisher": "NSE",
       "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
-      "status": "blocked",
-      "notes": [
-        "https://www.nseindia.com/api/corporate-sast-reg29?index=equities&from_date=11-11-2026&to_date=26-12-2026 -> None: https://www.nseindia.com/api/corporate-sast-reg29?index=equities&from_date=11-11-2026&to_date=26-12-2026 -> 403: forbidden"
-      ],
+      "status": "working",
+      "notes": [],
       "as_of": "2026-12-24",
+      "coverage": "2026-10-21 to 2026-12-24",
       "rows": 599
     },
     {
@@ -126,24 +124,36 @@
       "name": "NSE PIT (insider) Regulation 7(2) filings + XBRL",
       "publisher": "NSE",
       "url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
-      "status": "blocked",
-      "notes": [
-        "https://www.nseindia.com/api/corporates-pit-gg?index=equities&from_date=05-12-2026&to_date=26-12-2026 -> None: https://www.nseindia.com/api/corporates-pit-gg?index=equities&from_date=05-12-2026&to_date=26-12-2026 -> 403: forbidden"
-      ],
-      "filings": 1144,
-      "parsed_trades": 2212
+      "status": "working",
+      "notes": [],
+      "as_of": "2026-12-24",
+      "coverage": "2026-09-01 to 2026-12-24",
+      "filings": 1166,
+      "parsed_trades": 2252,
+      "xml_new": 22,
+      "xml_fail": 0
     },
     {
       "id": "nse_pledges",
       "name": "NSE promoter pledged-share disclosures (Reg. 31 book)",
       "publisher": "NSE",
       "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-      "status": "blocked",
+      "status": "working",
       "notes": [
-        "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots.",
-        "https://www.nseindia.com/api/corporate-pledgedata?index=equities&from_date=26-11-2026&to_date=26-12-2026 -> None: https://www.nseindia.com/api/corporate-pledgedata?index=equities&from_date=26-11-2026&to_date=26-12-2026 -> 403: forbidden"
+        "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots."
       ],
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-27",
+      "rows": 0,
+      "snapshots_kept": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-27"
+      ]
     },
     {
       "id": "amfi_monthly",
@@ -2346,150 +2356,19 @@
         }
       ],
       "windows_by_category": {
-        "amfi_hybrid_schemes__arbitrage_fund": {
-          "name": "arbitrage fund",
-          "section": "hybrid schemes",
-          "windows": {
-            "1m": {
-              "value": 5845.29,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-11-30",
-              "to": "2026-11-30"
-            },
-            "3m": {
-              "value": 5817.8,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-09-30",
-              "to": "2026-11-30"
-            },
-            "12m": {
-              "value": 22882.38,
-              "status": "ok",
-              "observations": 12,
-              "from": "2025-12-31",
-              "to": "2026-11-30"
-            }
-          }
-        },
-        "amfi_exchange_traded_funds_etfs__gold_etf": {
-          "name": "gold etf",
-          "section": "exchange traded funds etfs",
-          "windows": {
-            "1m": {
-              "value": 9076.77,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-11-30",
-              "to": "2026-11-30"
-            },
-            "3m": {
-              "value": 17001.41,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-09-30",
-              "to": "2026-11-30"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 4,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_exchange_traded_funds_etfs__equity_etf": {
-          "name": "equity etf",
-          "section": "exchange traded funds etfs",
-          "windows": {
-            "1m": {
-              "value": -824.53,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-11-30",
-              "to": "2026-11-30"
-            },
-            "3m": {
-              "value": 22109.21,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-09-30",
-              "to": "2026-11-30"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 4,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_equity_schemes__dividend_yield_fund": {
-          "name": "dividend yield fund",
+        "amfi_equity_schemes__value_fund": {
+          "name": "value fund",
           "section": "equity schemes",
           "windows": {
             "1m": {
-              "value": -173.55,
+              "value": -502.49,
               "status": "ok",
               "observations": 1,
               "from": "2026-11-30",
               "to": "2026-11-30"
             },
             "3m": {
-              "value": -87.06,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-09-30",
-              "to": "2026-11-30"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 4,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_equity_schemes__small_cap_fund": {
-          "name": "small cap fund",
-          "section": "equity schemes",
-          "windows": {
-            "1m": {
-              "value": 5258.29,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-11-30",
-              "to": "2026-11-30"
-            },
-            "3m": {
-              "value": 20704.35,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-09-30",
-              "to": "2026-11-30"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 4,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_equity_schemes__focused_fund": {
-          "name": "focused fund",
-          "section": "equity schemes",
-          "windows": {
-            "1m": {
-              "value": 363.09,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-11-30",
-              "to": "2026-11-30"
-            },
-            "3m": {
-              "value": 2679.28,
+              "value": 1344.63,
               "status": "ok",
               "observations": 3,
               "from": "2026-09-30",
@@ -2529,19 +2408,254 @@
             }
           }
         },
-        "amfi_equity_schemes__flexi_cap_fund": {
-          "name": "flexi cap fund",
+        "amfi_equity_schemes__dividend_yield_fund": {
+          "name": "dividend yield fund",
           "section": "equity schemes",
           "windows": {
             "1m": {
-              "value": 3122.01,
+              "value": -173.55,
               "status": "ok",
               "observations": 1,
               "from": "2026-11-30",
               "to": "2026-11-30"
             },
             "3m": {
-              "value": 14803.77,
+              "value": -87.06,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-09-30",
+              "to": "2026-11-30"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 4,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_exchange_traded_funds_etfs__gold_etf": {
+          "name": "gold etf",
+          "section": "exchange traded funds etfs",
+          "windows": {
+            "1m": {
+              "value": 9076.77,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-11-30",
+              "to": "2026-11-30"
+            },
+            "3m": {
+              "value": 17001.41,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-09-30",
+              "to": "2026-11-30"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 4,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_equity_schemes__focused_fund": {
+          "name": "focused fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": 363.09,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-11-30",
+              "to": "2026-11-30"
+            },
+            "3m": {
+              "value": 2679.28,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-09-30",
+              "to": "2026-11-30"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 4,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_equity_schemes__small_cap_fund": {
+          "name": "small cap fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": 5258.29,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-11-30",
+              "to": "2026-11-30"
+            },
+            "3m": {
+              "value": 20704.35,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-09-30",
+              "to": "2026-11-30"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 4,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_hybrid_schemes__arbitrage_fund": {
+          "name": "arbitrage fund",
+          "section": "hybrid schemes",
+          "windows": {
+            "1m": {
+              "value": 5845.29,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-11-30",
+              "to": "2026-11-30"
+            },
+            "3m": {
+              "value": 5817.8,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-09-30",
+              "to": "2026-11-30"
+            },
+            "12m": {
+              "value": 22882.38,
+              "status": "ok",
+              "observations": 12,
+              "from": "2025-12-31",
+              "to": "2026-11-30"
+            }
+          }
+        },
+        "amfi_equity_schemes__multi_cap_fund": {
+          "name": "multi cap fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": 1718.64,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-11-30",
+              "to": "2026-11-30"
+            },
+            "3m": {
+              "value": 8556.05,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-09-30",
+              "to": "2026-11-30"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 4,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_equity_schemes__thematic_fund": {
+          "name": "thematic fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": -2244.9,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-11-30",
+              "to": "2026-11-30"
+            },
+            "3m": {
+              "value": 717.64,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-09-30",
+              "to": "2026-11-30"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 4,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_debt_schemes__liquid_fund": {
+          "name": "liquid fund",
+          "section": "debt schemes",
+          "windows": {
+            "1m": {
+              "value": 23944.85,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-11-30",
+              "to": "2026-11-30"
+            },
+            "3m": {
+              "value": -1264.61,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-09-30",
+              "to": "2026-11-30"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 4,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_equity_schemes__elss_tax_saver_fund": {
+          "name": "elss tax saver fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": -1283.38,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-11-30",
+              "to": "2026-11-30"
+            },
+            "3m": {
+              "value": -2523.39,
+              "status": "ok",
+              "observations": 3,
+              "from": "2026-09-30",
+              "to": "2026-11-30"
+            },
+            "12m": {
+              "value": null,
+              "status": "insufficient_data",
+              "observations": 4,
+              "min_required": 12
+            }
+          }
+        },
+        "amfi_equity_schemes__large_cap_fund": {
+          "name": "large cap fund",
+          "section": "equity schemes",
+          "windows": {
+            "1m": {
+              "value": -3520.84,
+              "status": "ok",
+              "observations": 1,
+              "from": "2026-11-30",
+              "to": "2026-11-30"
+            },
+            "3m": {
+              "value": -1628.98,
               "status": "ok",
               "observations": 3,
               "from": "2026-09-30",
@@ -2582,19 +2696,19 @@
             }
           }
         },
-        "amfi_equity_schemes__contra_fund": {
-          "name": "contra fund",
+        "amfi_equity_schemes__flexi_cap_fund": {
+          "name": "flexi cap fund",
           "section": "equity schemes",
           "windows": {
             "1m": {
-              "value": -457.96,
+              "value": 3122.01,
               "status": "ok",
               "observations": 1,
               "from": "2026-11-30",
               "to": "2026-11-30"
             },
             "3m": {
-              "value": 1138.29,
+              "value": 14803.77,
               "status": "ok",
               "observations": 3,
               "from": "2026-09-30",
@@ -2608,19 +2722,19 @@
             }
           }
         },
-        "amfi_equity_schemes__value_fund": {
-          "name": "value fund",
+        "amfi_equity_schemes__contra_fund": {
+          "name": "contra fund",
           "section": "equity schemes",
           "windows": {
             "1m": {
-              "value": -502.49,
+              "value": -457.96,
               "status": "ok",
               "observations": 1,
               "from": "2026-11-30",
               "to": "2026-11-30"
             },
             "3m": {
-              "value": 1344.63,
+              "value": 1138.29,
               "status": "ok",
               "observations": 3,
               "from": "2026-09-30",
@@ -2660,45 +2774,19 @@
             }
           }
         },
-        "amfi_equity_schemes__multi_cap_fund": {
-          "name": "multi cap fund",
-          "section": "equity schemes",
+        "amfi_exchange_traded_funds_etfs__equity_etf": {
+          "name": "equity etf",
+          "section": "exchange traded funds etfs",
           "windows": {
             "1m": {
-              "value": 1718.64,
+              "value": -824.53,
               "status": "ok",
               "observations": 1,
               "from": "2026-11-30",
               "to": "2026-11-30"
             },
             "3m": {
-              "value": 8556.05,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-09-30",
-              "to": "2026-11-30"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 4,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_debt_schemes__liquid_fund": {
-          "name": "liquid fund",
-          "section": "debt schemes",
-          "windows": {
-            "1m": {
-              "value": 23944.85,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-11-30",
-              "to": "2026-11-30"
-            },
-            "3m": {
-              "value": -1264.61,
+              "value": 22109.21,
               "status": "ok",
               "observations": 3,
               "from": "2026-09-30",
@@ -2725,84 +2813,6 @@
             },
             "3m": {
               "value": 16528.44,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-09-30",
-              "to": "2026-11-30"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 4,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_equity_schemes__large_cap_fund": {
-          "name": "large cap fund",
-          "section": "equity schemes",
-          "windows": {
-            "1m": {
-              "value": -3520.84,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-11-30",
-              "to": "2026-11-30"
-            },
-            "3m": {
-              "value": -1628.98,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-09-30",
-              "to": "2026-11-30"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 4,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_equity_schemes__elss_tax_saver_fund": {
-          "name": "elss tax saver fund",
-          "section": "equity schemes",
-          "windows": {
-            "1m": {
-              "value": -1283.38,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-11-30",
-              "to": "2026-11-30"
-            },
-            "3m": {
-              "value": -2523.39,
-              "status": "ok",
-              "observations": 3,
-              "from": "2026-09-30",
-              "to": "2026-11-30"
-            },
-            "12m": {
-              "value": null,
-              "status": "insufficient_data",
-              "observations": 4,
-              "min_required": 12
-            }
-          }
-        },
-        "amfi_equity_schemes__thematic_fund": {
-          "name": "thematic fund",
-          "section": "equity schemes",
-          "windows": {
-            "1m": {
-              "value": -2244.9,
-              "status": "ok",
-              "observations": 1,
-              "from": "2026-11-30",
-              "to": "2026-11-30"
-            },
-            "3m": {
-              "value": 717.64,
               "status": "ok",
               "observations": 3,
               "from": "2026-09-30",
@@ -5454,8 +5464,8 @@
       "note": "SEBI PIT Regulation 7(2) filings on NSE. Quantities and values come from each filing's official XBRL, not from an AI summary. A cluster means several different people reported buying the same company in a short window; it is not a recommendation.",
       "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
       "label": "REPORTED ANNOUNCEMENT",
-      "filings_listed": 1144,
-      "trades_parsed": 2212,
+      "filings_listed": 1166,
+      "trades_parsed": 2252,
       "top_buys": [
         {
           "symbol": "CRAFTSMAN",
@@ -6976,446 +6986,11 @@
       "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
       "label": "REPORTED ANNOUNCEMENT",
       "status": "ok",
-      "as_of": "2026-12-24",
-      "prev": "2026-12-23",
-      "rising": [
-        {
-          "company": "Neogen Chemicals Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 14.31,
-          "num_shares_pledged": 4297938.0,
-          "pct_promoter_holding": 48.31,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 5.52,
-          "chg_pp": 8.79,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "Jindal Drilling And Industries Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 8.61,
-          "num_shares_pledged": 2492198.0,
-          "pct_promoter_holding": 66.78,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 6.27,
-          "chg_pp": 2.34,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "Healthcare Global Enterprises Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 6.17,
-          "num_shares_pledged": 9195217.0,
-          "pct_promoter_holding": 64.21,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 5.07,
-          "chg_pp": 1.1,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "Strides Pharma Science Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 25.63,
-          "num_shares_pledged": 23610085.0,
-          "pct_promoter_holding": 29.0,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 24.57,
-          "chg_pp": 1.06,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "LLOYDS ENGINEERING WORKS LIMITED",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 29.56,
-          "num_shares_pledged": 455952258.0,
-          "pct_promoter_holding": 40.08,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 28.56,
-          "chg_pp": 1.0,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "Arisinfra Solutions Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 19.32,
-          "num_shares_pledged": 15802671.0,
-          "pct_promoter_holding": 39.68,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 18.34,
-          "chg_pp": 0.98,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "SBC Exports Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 39.95,
-          "num_shares_pledged": 190240541.0,
-          "pct_promoter_holding": 50.97,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 39.04,
-          "chg_pp": 0.91,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "Jindal Worldwide Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 31.26,
-          "num_shares_pledged": 312512185.0,
-          "pct_promoter_holding": 61.76,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 30.54,
-          "chg_pp": 0.72,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "The Andhra Sugars Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 9.89,
-          "num_shares_pledged": 12519466.0,
-          "pct_promoter_holding": 50.49,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 9.31,
-          "chg_pp": 0.58,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "Walchandnagar Industries Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 28.75,
-          "num_shares_pledged": 19450639.0,
-          "pct_promoter_holding": 31.59,
-          "shp_as_of": "2026-06-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 28.34,
-          "chg_pp": 0.41,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "One Point One Solutions Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 41.62,
-          "num_shares_pledged": 109486330.0,
-          "pct_promoter_holding": 52.31,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 41.22,
-          "chg_pp": 0.4,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "Dishman Carbogen Amcis Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 17.06,
-          "num_shares_pledged": 26748915.0,
-          "pct_promoter_holding": 59.32,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 16.67,
-          "chg_pp": 0.39,
-          "prev_as_of": "2026-12-23"
-        }
-      ],
-      "falling": [
-        {
-          "company": "Arcotech Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 7.94,
-          "num_shares_pledged": 8233964.0,
-          "pct_promoter_holding": 38.91,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 17.79,
-          "chg_pp": -9.85,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "Uravi Defence and Technology Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 13.02,
-          "num_shares_pledged": 1483805.0,
-          "pct_promoter_holding": 40.05,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 14.87,
-          "chg_pp": -1.85,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "Hubtown Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 27.23,
-          "num_shares_pledged": 46134962.0,
-          "pct_promoter_holding": 33.17,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 28.91,
-          "chg_pp": -1.68,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "Manaksia Coated Metals & Industries Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 15.84,
-          "num_shares_pledged": 18792620.0,
-          "pct_promoter_holding": 57.78,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 17.11,
-          "chg_pp": -1.27,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "Akme Fintrade (India) Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 14.59,
-          "num_shares_pledged": 65340322.0,
-          "pct_promoter_holding": 38.94,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 15.63,
-          "chg_pp": -1.04,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "Goyal Aluminiums Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 1.09,
-          "num_shares_pledged": 1561759.0,
-          "pct_promoter_holding": 69.94,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 2.01,
-          "chg_pp": -0.92,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "GRM Overseas Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 9.29,
-          "num_shares_pledged": 19244972.0,
-          "pct_promoter_holding": 63.06,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 9.89,
-          "chg_pp": -0.6,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "Texmaco Infrastructure & Holdings Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 2.89,
-          "num_shares_pledged": 3666162.0,
-          "pct_promoter_holding": 66.55,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 3.44,
-          "chg_pp": -0.55,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "MBL Infrastructure Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 20.97,
-          "num_shares_pledged": 32682755.0,
-          "pct_promoter_holding": 74.57,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 21.44,
-          "chg_pp": -0.47,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "STEEL EXCHANGE INDIA LIMITED",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 57.06,
-          "num_shares_pledged": 726375373.0,
-          "pct_promoter_holding": 49.67,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 57.52,
-          "chg_pp": -0.46,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "Olectra Greentech Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 10.83,
-          "num_shares_pledged": 8881560.0,
-          "pct_promoter_holding": 50.02,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 11.28,
-          "chg_pp": -0.45,
-          "prev_as_of": "2026-12-23"
-        },
-        {
-          "company": "Arihant Capital Markets Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 2.89,
-          "num_shares_pledged": 3150852.0,
-          "pct_promoter_holding": 67.67,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT",
-          "prev_pct": 3.33,
-          "chg_pp": -0.44,
-          "prev_as_of": "2026-12-23"
-        }
-      ],
-      "largest": [
-        {
-          "company": "Era Infra Engineering Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 95.4,
-          "num_shares_pledged": 207241975.0,
-          "pct_promoter_holding": 71.43,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT"
-        },
-        {
-          "company": "DQ Entertainment (International) Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 75.67,
-          "num_shares_pledged": 59896984.0,
-          "pct_promoter_holding": 75.0,
-          "shp_as_of": "2023-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT"
-        },
-        {
-          "company": "Ankit Metal & Power Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 71.39,
-          "num_shares_pledged": 100734633.0,
-          "pct_promoter_holding": 71.02,
-          "shp_as_of": "2024-03-31",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT"
-        },
-        {
-          "company": "Parenteral Drugs (India) Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 70.58,
-          "num_shares_pledged": 20744353.0,
-          "pct_promoter_holding": 73.29,
-          "shp_as_of": "2022-03-31",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT"
-        },
-        {
-          "company": "Impex Ferro Tech Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 69.89,
-          "num_shares_pledged": 60923814.0,
-          "pct_promoter_holding": 69.1,
-          "shp_as_of": "2025-03-31",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT"
-        },
-        {
-          "company": "Indo Tech Transformers Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 62.01,
-          "num_shares_pledged": 6585280.0,
-          "pct_promoter_holding": 70.29,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT"
-        },
-        {
-          "company": "B. L. Kashyap and Sons Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 61.77,
-          "num_shares_pledged": 139248073.0,
-          "pct_promoter_holding": 61.73,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT"
-        },
-        {
-          "company": "Unity Infraprojects Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 60.52,
-          "num_shares_pledged": 73145703.0,
-          "pct_promoter_holding": 60.3,
-          "shp_as_of": "2019-12-31",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT"
-        },
-        {
-          "company": "Bedmutha Industries Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 59.93,
-          "num_shares_pledged": 19326681.0,
-          "pct_promoter_holding": 57.09,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT"
-        },
-        {
-          "company": "Future Market Networks Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 58.83,
-          "num_shares_pledged": 37416139.0,
-          "pct_promoter_holding": 69.95,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT"
-        },
-        {
-          "company": "Goa Carbon Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 58.78,
-          "num_shares_pledged": 5313289.0,
-          "pct_promoter_holding": 59.72,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT"
-        },
-        {
-          "company": "Blue Blends (I) Limited",
-          "date": "2026-12-24",
-          "pct_shares_pledged": 58.71,
-          "num_shares_pledged": 11527545.0,
-          "pct_promoter_holding": 94.87,
-          "shp_as_of": "2026-09-30",
-          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-          "label": "REPORTED ANNOUNCEMENT"
-        }
-      ]
+      "as_of": "2026-12-27",
+      "prev": "2026-12-24",
+      "rising": [],
+      "falling": [],
+      "largest": []
     }
   },
   "analyst_notes": {
