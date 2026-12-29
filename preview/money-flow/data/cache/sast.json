@@ -14422,5 +14422,29 @@
     "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
     "label": "REPORTED ANNOUNCEMENT",
     "date": "2026-12-24"
+  },
+  {
+    "id": "183892|TRUALT|29-Dec-2026 09:12",
+    "symbol": "TRUALT",
+    "company": "TruAlt Bioenergy Limited",
+    "person": "Nirani Holdings Private Limited",
+    "promoter": true,
+    "reg_type": "Reg29(2)",
+    "kind": "Acquisition",
+    "mode": "Open Market",
+    "instrument": "Equity shares",
+    "period": "24-DEC-2026 to 24-DEC-2026",
+    "filed_at": "29-Dec-2026 09:12",
+    "shares_acq": 1767520.0,
+    "shares_sale": null,
+    "shares_after": 62266170.0,
+    "pct_acq": 2.06,
+    "pct_sale": null,
+    "pct_after": 72.61,
+    "attachment": "https://nsearchives.nseindia.in/corporate/Dis10_12292026091229_55197.zip",
+    "source_id": "nse_sast_reg29",
+    "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
+    "label": "REPORTED ANNOUNCEMENT",
+    "date": "2026-12-29"
   }
 ]
