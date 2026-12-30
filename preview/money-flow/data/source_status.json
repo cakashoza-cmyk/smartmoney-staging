@@ -18,9 +18,9 @@
     "status": "working",
     "notes": [],
     "latest_attempt_ok": true,
-    "as_of": "2026-12-29",
-    "coverage": "2025-12-01 to 2026-12-29",
-    "rows": 261,
+    "as_of": "2026-12-30",
+    "coverage": "2025-12-01 to 2026-12-30",
+    "rows": 262,
     "months_fetched": 2
   },
   {
@@ -32,9 +32,9 @@
     "notes": [
       "NSE publishes only the latest session via this public API; history is accumulated run by run."
     ],
-    "as_of": "2026-12-29",
-    "rows": 25,
-    "coverage": "2026-11-20 to 2026-12-29"
+    "as_of": "2026-12-30",
+    "rows": 26,
+    "coverage": "2026-11-20 to 2026-12-30"
   },
   {
     "id": "nse_deals",
@@ -43,9 +43,9 @@
     "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-29",
-    "coverage": "2025-11-25 to 2026-12-29",
-    "rows": 40214
+    "as_of": "2026-12-30",
+    "coverage": "2025-11-26 to 2026-12-30",
+    "rows": 40436
   },
   {
     "id": "nse_sast_reg29",
@@ -65,11 +65,11 @@
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-29",
-    "coverage": "2026-09-01 to 2026-12-29",
-    "filings": 1233,
-    "parsed_trades": 2367,
-    "xml_new": 33,
+    "as_of": "2026-12-30",
+    "coverage": "2026-06-05 to 2026-12-30",
+    "filings": 1282,
+    "parsed_trades": 2487,
+    "xml_new": 49,
     "xml_fail": 0
   },
   {
@@ -81,17 +81,17 @@
     "notes": [
       "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots."
     ],
-    "as_of": "2026-12-29",
-    "rows": 1710,
+    "as_of": "2026-12-30",
+    "rows": 1709,
     "snapshots_kept": [
-      "2026-12-20",
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
       "2026-12-24",
       "2026-12-27",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ]
   },
   {

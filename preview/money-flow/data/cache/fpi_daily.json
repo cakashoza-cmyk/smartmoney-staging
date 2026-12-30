@@ -6771,8 +6771,9 @@
     "aifs_net": 0.0,
     "debt_net": -4823.55,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-02",
@@ -6798,8 +6799,9 @@
     "aifs_net": 0.0,
     "debt_net": 245.68,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-03",
@@ -6825,8 +6827,9 @@
     "aifs_net": 0.0,
     "debt_net": 1024.14,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-04",
@@ -6852,8 +6855,9 @@
     "aifs_net": 0.0,
     "debt_net": -341.15,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-07",
@@ -6879,8 +6883,9 @@
     "aifs_net": 0.0,
     "debt_net": 577.07,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-08",
@@ -6906,8 +6911,9 @@
     "aifs_net": 0.0,
     "debt_net": -345.78,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-09",
@@ -6933,8 +6939,9 @@
     "aifs_net": 0.0,
     "debt_net": -376.64,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-10",
@@ -6960,8 +6967,9 @@
     "aifs_net": 0.0,
     "debt_net": 399.19,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-11",
@@ -6987,8 +6995,9 @@
     "aifs_net": 0.0,
     "debt_net": 98.63,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-14",
@@ -7014,8 +7023,9 @@
     "aifs_net": 0.0,
     "debt_net": -196.2,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-15",
@@ -7041,8 +7051,9 @@
     "aifs_net": 0.0,
     "debt_net": -604.13,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-16",
@@ -7068,8 +7079,9 @@
     "aifs_net": 0.0,
     "debt_net": -346.35,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-17",
@@ -7095,8 +7107,9 @@
     "aifs_net": 0.0,
     "debt_net": 31.07,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-18",
@@ -7122,8 +7135,9 @@
     "aifs_net": 0.0,
     "debt_net": -129.9,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-21",
@@ -7149,8 +7163,9 @@
     "aifs_net": 0.0,
     "debt_net": -466.8,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-22",
@@ -7176,8 +7191,9 @@
     "aifs_net": 0.0,
     "debt_net": 751.08,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-23",
@@ -7203,8 +7219,9 @@
     "aifs_net": 0.0,
     "debt_net": -21.1,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-24",
@@ -7230,8 +7247,9 @@
     "aifs_net": 0.0,
     "debt_net": 690.28,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-28",
@@ -7257,8 +7275,9 @@
     "aifs_net": 0.0,
     "debt_net": 172.31,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   },
   {
     "date": "2026-12-29",
@@ -7284,7 +7303,36 @@
     "aifs_net": 0.0,
     "debt_net": -124.58,
     "source_id": "nsdl_fpi_daily",
-    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
-    "label": "VERIFIED FACT"
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
+  },
+  {
+    "date": "2026-12-30",
+    "reporting_date": "2026-12-30",
+    "equity_exchange_net": 2921.26,
+    "equity_buy": 14634.07,
+    "equity_sell": 10191.93,
+    "equity_net": 4442.14,
+    "debt_general_buy": 18981.61,
+    "debt_general_sell": 6076.32,
+    "debt_general_net": 12905.29,
+    "debt_vrr_buy": 80313.61,
+    "debt_vrr_sell": 103074.87,
+    "debt_vrr_net": -22761.26,
+    "debt_far_buy": 299847.2,
+    "debt_far_sell": 274101.29,
+    "debt_far_net": 25745.91,
+    "hybrid_buy": 16155.55,
+    "hybrid_sell": 22749.54,
+    "hybrid_net": -6593.99,
+    "aifs_buy": 10.52,
+    "aifs_sell": 13.98,
+    "aifs_net": -3.46,
+    "debt_net": 15889.94,
+    "source_id": "nsdl_fpi_daily",
+    "source_url": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+    "label": "VERIFIED FACT",
+    "archive_to_date": "2026-12-31"
   }
 ]
