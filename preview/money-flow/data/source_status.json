@@ -18,9 +18,9 @@
     "status": "working",
     "notes": [],
     "latest_attempt_ok": true,
-    "as_of": "2026-12-31",
-    "coverage": "2025-12-01 to 2026-12-31",
-    "rows": 263,
+    "as_of": "2027-01-01",
+    "coverage": "2025-12-01 to 2027-01-01",
+    "rows": 264,
     "months_fetched": 2
   },
   {
@@ -32,9 +32,9 @@
     "notes": [
       "NSE publishes only the latest session via this public API; history is accumulated run by run."
     ],
-    "as_of": "2026-12-31",
-    "rows": 27,
-    "coverage": "2026-11-20 to 2026-12-31"
+    "as_of": "2027-01-01",
+    "rows": 28,
+    "coverage": "2026-11-20 to 2027-01-01"
   },
   {
     "id": "nse_deals",
@@ -43,19 +43,20 @@
     "url": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
     "status": "working",
     "notes": [],
-    "as_of": "2026-12-31",
-    "coverage": "2025-11-27 to 2026-12-31",
-    "rows": 40620
+    "as_of": "2027-01-01",
+    "coverage": "2025-11-28 to 2027-01-01",
+    "rows": 40855
   },
   {
     "id": "nse_sast_reg29",
     "name": "NSE SAST Regulation 29 disclosures",
     "publisher": "NSE",
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-29",
-    "status": "working",
-    "notes": [],
+    "status": "blocked",
+    "notes": [
+      "Expecting value: line 2 column 1 (char 1)"
+    ],
     "as_of": "2026-12-29",
-    "coverage": "2026-10-21 to 2026-12-29",
     "rows": 602
   },
   {
@@ -63,36 +64,24 @@
     "name": "NSE PIT (insider) Regulation 7(2) filings + XBRL",
     "publisher": "NSE",
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-insider-trading",
-    "status": "working",
-    "notes": [],
-    "as_of": "2026-12-31",
-    "coverage": "2026-06-05 to 2026-12-31",
+    "status": "blocked",
+    "notes": [
+      "Expecting value: line 2 column 1 (char 1)"
+    ],
     "filings": 1335,
-    "parsed_trades": 2585,
-    "xml_new": 53,
-    "xml_fail": 0
+    "parsed_trades": 2585
   },
   {
     "id": "nse_pledges",
     "name": "NSE promoter pledged-share disclosures (Reg. 31 book)",
     "publisher": "NSE",
     "url": "https://www.nseindia.com/companies-listing/corporate-filings-regulation-31",
-    "status": "working",
+    "status": "blocked",
     "notes": [
-      "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots."
+      "This public API returns a book of current pledge positions, not a labelled creation/release event log. Changes are computed by comparing snapshots.",
+      "Expecting value: line 2 column 1 (char 1)"
     ],
-    "as_of": "2026-12-31",
-    "rows": 1709,
-    "snapshots_kept": [
-      "2026-12-22",
-      "2026-12-23",
-      "2026-12-24",
-      "2026-12-27",
-      "2026-12-28",
-      "2026-12-29",
-      "2026-12-30",
-      "2026-12-31"
-    ]
+    "as_of": "2026-12-31"
   },
   {
     "id": "amfi_monthly",
